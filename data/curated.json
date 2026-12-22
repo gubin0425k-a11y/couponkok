@@ -43,5 +43,20 @@
   "apply": "쿠팡이츠 앱 [마이이츠 > 할인쿠폰]에서 쿠폰팩 확인 → 주문 시 적용",
   "link": "https://www.coupangeats.com/",
   "source": "https://benefitshub.co.kr/coupangeats-coupon/"
+ },
+ {
+  "platform_id": "musinsa-promo-code",
+  "platform": "무신사",
+  "category": "fashion",
+  "type": "signup",
+  "section": "신규 가입 혜택",
+  "benefit": "신규 회원 첫 구매 할인 쿠폰팩",
+  "condition": "무신사 신규 가입 회원",
+  "expiry": "무기한",
+  "expires_at": null,
+  "code": null,
+  "apply": "무신사 가입 후 [마이페이지 > 쿠폰]에서 신규 쿠폰 확인 → 결제 시 적용",
+  "link": "https://www.musinsa.com/",
+  "source": "https://benefitshub.co.kr/musinsa-promo-code/"
  }
 ]

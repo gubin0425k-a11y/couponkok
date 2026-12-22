@@ -155,7 +155,7 @@ def normalize_money(text: str) -> str:
     out = re.sub(r"(" + _NUM + r")\s*(달러|유로|파운드|엔화|엔|위안화|위안|元|円)(?![가-힣])", word_after, out)
 
     # 7) 숫자 없이 남은 통화 단위는 '원'으로 바꾼다.
-    out = re.sub(r"(?<![가-힣])(달러|유로|파운드|위안|엔화)(?![가-힣])", "원", out)
+    out = re.sub(r"(?<![가-힣])(달러|유로|파운드|위안화?|엔화)(?![가-힣])", "원", out)
 
     # 8) 남은 기호 정리
     out = out.replace("US$", "원").replace("$", "원")
@@ -165,9 +165,13 @@ def normalize_money(text: str) -> str:
 
 
 # 검증용: 외화 표기가 남아 있는지
+# 한글 통화명(유로·달러 등)은 '유로카', '유로스타' 같은 고유명사 오탐을 막기 위해
+# 앞뒤 한글 경계를 확인하고, 3자리 통화 코드(EUR·AUD 등)는 영문 단어 경계를 확인한다.
 FOREIGN_PATTERN = re.compile(
-    r"[$€£¥￥₩￦]|USD|EUR|GBP|JPY|CNY|HKD|TWD|SGD|THB|VND|AUD|CAD|CHF|"
-    r"달러|유로|파운드|위안|엔화|만엔|[0-9]엔"
+    r"[$€£¥￥₩￦]|"
+    r"\b(?:USD|EUR|GBP|JPY|CNY|HKD|TWD|SGD|THB|VND|AUD|CAD|CHF|NZD|MYR|PHP|IDR)\b|"
+    r"(?<![가-힣])(?:달러|유로|파운드|위안화?|엔화)(?![가-힣])|"
+    r"만\s*엔(?![가-힣])|[0-9]\s*엔(?![가-힣])"
 )
 
 

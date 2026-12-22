@@ -3,8 +3,8 @@
 
 공개 소스(benefitshub.co.kr 의 카테고리/플랫폼 페이지)를 직접 읽어
 표 형태의 쿠폰 데이터를 뽑아 data/coupons.json 을 만든다.
-GitHub Actions 에서 하루 3회(정해진 날짜) 실행되며, 실행에 필요한 패키지는
-파이썬 표준 라이브러리뿐이다.
+GitHub Actions 에서 정해진 날짜(매달 1,4,7,10,13,16,19,22,25,28,30일 오전 10시 KST)에
+실행되며, 실행에 필요한 패키지는 파이썬 표준 라이브러리뿐이다.
 
 사용법:
     python scripts/update_coupons.py            # 수집 후 data/ 갱신
@@ -45,15 +45,20 @@ from platforms import (  # noqa: E402
     TYPE_LABELS,
     ZIP_LABELS,
     ZIP_ORDER,
+    popularity_rank,
     zip_for,
 )
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 CACHE_DIR = os.path.join(ROOT, ".cache")
-UA = "Mozilla/5.0 (compatible; CouponLibraryBot/1.0; +https://github.com/gubin0425k-a11y/coupon-library)"
+UA = "Mozilla/5.0 (compatible; CouponKokBot/1.0; +https://github.com/gubin0425k-a11y/couponkok)"
 KST = dt.timezone(dt.timedelta(hours=9))
 NO_EXPIRY = "무기한"
+
+
+def today_kst() -> dt.date:
+    return dt.datetime.now(KST).date()
 
 
 # --------------------------------------------------------------------------
@@ -228,6 +233,7 @@ def parse_expiry(text: str) -> tuple[str | None, bool]:
 
     # "시작 : 11/01 ~ 종료 : 12/03" 처럼 두 날짜가 있으면 끝나는 날짜를 쓴다.
     pick = candidates[-1] if len(candidates) > 1 and "종료" in cleaned else candidates[0]
+    today = today_kst()
     try:
         if len(pick) == 3:
             year, month, day = (int(v) for v in pick)
@@ -235,7 +241,7 @@ def parse_expiry(text: str) -> tuple[str | None, bool]:
                 year += 2000
             short_year = len(str(pick[0])) <= 2
         else:
-            year = dt.date.today().year
+            year = today.year
             month, day = int(pick[0]), int(pick[1])
             short_year = True
         date = dt.date(year, month, day)
@@ -243,12 +249,12 @@ def parse_expiry(text: str) -> tuple[str | None, bool]:
         return None, False
 
     # 연도가 생략된 날짜가 이미 오래전이면 다음 해로 본다.
-    if short_year and date < dt.date.today() - dt.timedelta(days=200):
+    if short_year and date < today - dt.timedelta(days=200):
         try:
             date = date.replace(year=date.year + 1)
         except ValueError:
             pass
-    return date.isoformat(), date < dt.date.today()
+    return date.isoformat(), date < today
 
 
 DATE_LIKE = re.compile(r"(\d|~|∼)")
@@ -569,6 +575,9 @@ def platform_coupons(slug: str, name: str, category: str, page: str, link_cache:
             code = row["code"]
             if row["expired"]:
                 continue
+            # 수집 출처의 개인 추천인 코드(예: benefitshub)는 제외한다.
+            if code and AFFILIATE_MARK in code.lower():
+                continue
             # 상시 할인가·카테고리 목록처럼 쿠폰 성격이 없는 행은 버린다.
             if not code and not LINK_PROMO_WORDS.search(benefit) and not row["expires_at"]:
                 continue
@@ -675,6 +684,9 @@ def validate(coupons: list[dict]) -> list[str]:
             problems.append(f"{idx}:{c.get('platform')}: 링크 형식 오류")
         if link and has_affiliate_mark(link):
             problems.append(f"{idx}:{c.get('platform')}: 링크에 원 출처 제휴 파라미터 '{link}'")
+        code_val = str(c.get("code") or "")
+        if code_val and AFFILIATE_MARK in code_val.lower():
+            problems.append(f"{idx}:{c.get('platform')}: 코드에 원 출처 추천인 '{code_val}'")
         for field in ("benefit", "condition", "apply", "section", "expiry"):
             if has_foreign(c.get(field) or ""):
                 problems.append(f"{idx}:{c.get('platform')}:{field} 에 외화 표기 '{c.get(field)}'")
@@ -698,7 +710,7 @@ def load_curated(platform_names: dict[str, str]) -> list[dict]:
         print(f"  ! curated.json 읽기 실패: {exc}", file=sys.stderr)
         return []
     out = []
-    today = dt.date.today().isoformat()
+    today = today_kst().isoformat()
     for item in items:
         if item.get("expires_at") and item["expires_at"] < today:
             continue
@@ -723,14 +735,64 @@ def load_curated(platform_names: dict[str, str]) -> list[dict]:
     return out
 
 
+def _merge_code_coupon(a: dict, b: dict) -> dict:
+    """같은 플랫폼·같은 코드가 요약 표와 상세 표에 중복 등장할 때 더 풍부한 정보로 병합한다."""
+    noise_sec = "결제통화에 따른 금액 비교"
+
+    def score(c: dict) -> tuple:
+        sec = c.get("section") or ""
+        ben = c.get("benefit") or ""
+        return (
+            0 if noise_sec in sec else 1,
+            1 if re.search(r"이상|최대|할인 한도", ben + " " + (c.get("condition") or "")) else 0,
+            1 if c.get("condition") else 0,
+            1 if c.get("expires_at") else 0,
+            len(ben),
+        )
+
+    best, other = (a, b) if score(a) >= score(b) else (b, a)
+    merged = dict(best)
+
+    # 기한은 구체적인 마감일(expires_at)이 있는 쪽을 우선 살린다.
+    if not merged.get("expires_at") and other.get("expires_at"):
+        merged["expires_at"] = other["expires_at"]
+        merged["expiry"] = other["expiry"]
+    elif merged.get("expiry") == NO_EXPIRY and other.get("expiry") and other["expiry"] != NO_EXPIRY:
+        merged["expiry"] = other["expiry"]
+
+    # 조건·섹션 보강
+    if not merged.get("condition") and other.get("condition"):
+        merged["condition"] = other["condition"]
+    if (not merged.get("section") or noise_sec in merged["section"]) and other.get("section") and noise_sec not in other["section"]:
+        merged["section"] = other["section"]
+
+    # 구체적 유형(card/member/signup)이 잡혀 있으면 일반 code 보다 우선한다.
+    if merged.get("type") == "code" and other.get("type") in ("signup", "card", "member"):
+        merged["type"] = other["type"]
+
+    return merged
+
+
 def dedupe(coupons: list[dict]) -> list[dict]:
-    out, seen = [], set()
+    out: list[dict] = []
+    seen_nocode: set[tuple[str, str]] = set()
+    by_code: dict[tuple[str, str], int] = {}
     for c in coupons:
-        key = (c["platform_id"], c.get("code") or "", c["benefit"])
-        if key in seen:
-            continue
-        seen.add(key)
-        out.append(c)
+        code = (c.get("code") or "").strip()
+        if code:
+            ckey = (c["platform_id"], code.upper())
+            if ckey in by_code:
+                idx = by_code[ckey]
+                out[idx] = _merge_code_coupon(out[idx], c)
+                continue
+            by_code[ckey] = len(out)
+            out.append(c)
+        else:
+            key = (c["platform_id"], c["benefit"])
+            if key in seen_nocode:
+                continue
+            seen_nocode.add(key)
+            out.append(c)
     for idx, c in enumerate(out):
         c["id"] = f"{c['platform_id']}-{idx}"
     return out
@@ -813,8 +875,8 @@ def build(offline: bool = False) -> dict:
         })
     for meta in platform_meta:
         meta["count"] = sum(1 for c in all_coupons if c["platform_id"] == meta["id"])
-    all_coupons.sort(key=lambda c: (c["platform"], TYPE_LABELS[c["type"]], c["expiry"] == NO_EXPIRY, c["benefit"]))
-    platform_meta.sort(key=lambda p: (-p["count"], p["name"]))
+    all_coupons.sort(key=lambda c: (popularity_rank(c["platform_id"]), c["platform"], TYPE_LABELS[c["type"]], c["expiry"] == NO_EXPIRY, c["benefit"]))
+    platform_meta.sort(key=lambda p: (popularity_rank(p["id"]), -p["count"], p["name"]))
 
     now = dt.datetime.now(KST)
     zips = []
@@ -902,6 +964,21 @@ def normalize_existing_data() -> int:
     return 0 if not leftover else 1
 
 
+def update_sitemap(lastmod: str) -> bool:
+    """sitemap.xml 의 <lastmod> 날짜를 최신 수집일로 갱신한다."""
+    path = os.path.join(ROOT, "sitemap.xml")
+    if not os.path.exists(path):
+        return False
+    with open(path, encoding="utf-8") as fh:
+        content = fh.read()
+    updated = re.sub(r"<lastmod>[^<]*</lastmod>", f"<lastmod>{lastmod}</lastmod>", content)
+    if updated == content:
+        return False
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(updated)
+    return True
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--offline", action="store_true", help="저장된 HTML 로만 실행")
@@ -929,6 +1006,8 @@ def main() -> int:
     data["validation"] = {"problems": len(problems)}
     with open(os.path.join(DATA_DIR, "coupons.json"), "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=1)
+    if update_sitemap(data["generated_date"]):
+        print(f"sitemap.xml 갱신: lastmod={data['generated_date']}")
 
     by_type: dict[str, int] = {}
     by_cat: dict[str, int] = {}

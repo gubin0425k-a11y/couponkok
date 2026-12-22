@@ -4,14 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>쿠폰콕 — 조건 맞춘 할인코드·전용 링크 모음</title>
-<meta name="description" content="쿠폰콕 - 여행·쇼핑·생활·패션 쿠폰을 모음ZIP 네 통에 담았습니다. 트립닷컴·알리익스프레스·마켓컬리 등 73개 플랫폼의 할인코드와 전용 링크를 로그인 없이 조건별로 확인하세요.">
+<meta name="description" content="쿠폰콕 - 여행·쇼핑·생활·패션 쿠폰을 모음ZIP 네 통에 담았습니다. 트립닷컴·알리익스프레스·마켓컬리·무신사 등 주요 인기 플랫폼의 할인코드와 전용 링크를 로그인 없이 조건별로 확인하세요.">
 <meta name="keywords" content="쿠폰콕, 할인코드, 프로모션 코드, 전용 링크, 할인쿠폰, 트립닷컴 할인코드, 알리익스프레스 쿠폰, 클룩 할인코드">
 <meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://gubin0425k-a11y.github.io/couponkok/">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="쿠폰콕 — 조건 맞춘 할인코드·전용 링크 모음">
-<meta property="og:description" content="여행·쇼핑·생활·패션 쿠폰을 모음ZIP 네 통에. 73개 플랫폼의 할인코드와 전용 링크를 조건별로 모았습니다.">
+<meta property="og:description" content="여행·쇼핑·생활·패션 쿠폰을 모음ZIP 네 통에. 주요 인기 플랫폼의 할인코드와 전용 링크를 조건별로 모았습니다.">
 <meta property="og:url" content="https://gubin0425k-a11y.github.io/couponkok/">
 <meta property="og:site_name" content="쿠폰콕">
 <meta property="og:locale" content="ko_KR">
@@ -24,10 +25,23 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://gubin0425k-a11y.github.io/couponkok/og-image.png">
 <meta name="twitter:title" content="쿠폰콕 — 조건 맞춘 할인코드·전용 링크 모음">
-<meta name="twitter:description" content="여행·쇼핑·생활·패션 쿠폰을 모음ZIP 네 통에. 73개 플랫폼의 할인코드와 전용 링크를 조건별로 모았습니다.">
+<meta name="twitter:description" content="여행·쇼핑·생활·패션 쿠폰을 모음ZIP 네 통에. 주요 인기 플랫폼의 할인코드와 전용 링크를 조건별로 모았습니다.">
 <meta name="twitter:image:alt" content="쿠폰콕 — 할인 쿠폰과 퍼센트 배지 일러스트">
 
-<link rel="stylesheet" href="./styles.css?v=20261124e">
+<script>
+(() => {
+  try {
+    const saved = localStorage.getItem("coupon-kok:theme");
+    const theme = saved === "dark" || saved === "light"
+      ? saved
+      : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.dataset.theme = theme;
+  } catch (_) {}
+})();
+</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="./styles.css?v=20261222l">
 <link rel="preload" as="image" href="./assets/zip-travel.webp" type="image/webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5bea'/%3E%3Cpath d='M18 22h28v8a6 6 0 0 0 0 12v8H18v-8a6 6 0 0 0 0-12z' fill='none' stroke='white' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">
@@ -55,17 +69,35 @@
         <span class="brand-sub">거짓 없는 진짜 쿠폰만 모았습니다</span>
       </span>
     </a>
-    <div class="header-meta">
-      <span class="dot" id="status-dot" aria-hidden="true"></span>
-      <span id="updated">불러오는 중…</span>
+    <div class="header-right">
+      <div class="header-meta">
+        <span class="dot" id="status-dot" aria-hidden="true"></span>
+        <span id="updated">불러오는 중…</span>
+      </div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="다크 모드 전환" title="다크 모드 전환"></button>
     </div>
   </div>
 
   <div class="wrap searchbar">
-    <label class="search">
-      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      <input id="search" type="search" placeholder="플랫폼·혜택 검색" autocomplete="off" aria-label="쿠폰 검색">
-    </label>
+    <div class="search-wrap" id="search-wrap">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="플랫폼·혜택·초성 검색 (예: 쿠파, ㅋㅍ, 트립)" autocomplete="off" aria-label="쿠폰 검색" aria-autocomplete="list" aria-controls="search-suggest" aria-expanded="false">
+        <button type="button" class="search-clear" id="search-clear" aria-label="검색어 지우기" hidden>
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+        </button>
+      </label>
+      <div class="search-dropdown" id="search-suggest" role="listbox" aria-label="검색 자동완성" hidden></div>
+    </div>
+    <a class="ghost-btn guide-nav-btn" href="#/guide" id="guide-btn" aria-label="플랫폼별 적용 방법">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M4.5 5.5A2.5 2.5 0 0 1 7 3h12.5v16H7a2.5 2.5 0 0 0-2.5 2.5V5.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M7 19h12.5v2H7a2 2 0 0 1 0-4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+      <span class="btn-label">적용 방법</span>
+    </a>
+    <a class="ghost-btn saved-btn" href="#/saved" id="saved-btn" aria-label="즐겨찾기 저장함">
+      <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+      <span class="btn-label">저장함</span>
+      <span class="btn-badge" id="saved-badge" hidden>0</span>
+    </a>
     <a class="ghost-btn" href="#/all" id="all-btn">전체 쿠폰</a>
   </div>
 </header>
@@ -73,12 +105,14 @@
 <main id="main">
   <section class="home wrap" id="home" aria-labelledby="home-title">
     <div class="home-intro">
-      <p class="eyebrow">쿠폰콕 모음ZIP</p>
-      <h1 class="home-title" id="home-title">오늘 쓸 쿠폰만 골라 담은 네 통</h1>
-      <p class="home-sub" id="home-sub">플랫폼 <b id="stat-platforms">-</b>개 · 쿠폰 <b id="stat-coupons">-</b>개 · 로그인 없이 바로</p>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>COUPONKOK · 모음ZIP</p>
+      <h1 class="home-title" id="home-title">오늘 바로 쓰는 진짜 쿠폰만, 네 통에</h1>
+      <p class="home-sub" id="home-sub">엄선 플랫폼 <b id="stat-platforms">-</b>곳 · 유효 쿠폰 <b id="stat-coupons">-</b>개 · 로그인 없이 즉시 사용</p>
     </div>
+    <div class="quick-bar" id="quick-keywords" aria-label="인기 검색어 및 바로가기"></div>
+    <div class="recent-bar" id="recent-platforms" hidden aria-label="최근 본 플랫폼"></div>
     <div class="zip-list" id="zip-list"></div>
-    <p class="home-foot">찾는 브랜드가 없으면 위 검색창에 이름을 적어 주세요. <a href="#/all">전체 쿠폰 792개 한 번에 보기</a></p>
+    <p class="home-foot">찾는 브랜드가 없으면 위 검색창에 이름이나 초성(예: ㅌㄹ, ㅇㄹ)을 적어 주세요. <a href="#/all">전체 쿠폰 한 번에 보기</a></p>
   </section>
 
   <section class="results" id="results" hidden aria-labelledby="view-title">
@@ -91,23 +125,56 @@
           <h2 id="view-title">쿠폰</h2>
           <p id="view-sub">-</p>
         </div>
-        <p class="count" id="count" aria-live="polite"></p>
+        <div class="results-actions">
+          <p class="count" id="count" aria-live="polite"></p>
+          <button type="button" class="icon-btn share-btn" id="share-btn" aria-label="현재 화면 링크 복사" title="현재 화면 링크 복사">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="18" cy="5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="18" cy="19" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 10.9 15.8 6.1M8.2 13.1l7.6 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
       </div>
-      <div class="chips" id="type-chips" aria-label="쿠폰 유형 선택"></div>
+      <div class="saved-platforms" id="saved-platforms" hidden aria-label="즐겨찾기한 플랫폼"></div>
+      <div class="toolbar">
+        <div class="chips" id="type-chips" aria-label="쿠폰 유형 선택"></div>
+        <div class="sort-bar" id="sort-bar" role="group" aria-label="정렬 기준"></div>
+      </div>
+      <div class="chips pay-chips" id="pay-chips" hidden aria-label="카드·간편결제 선택"></div>
       <div class="chips subtle" id="platform-chips" aria-label="플랫폼 선택"></div>
     </div>
     <div class="wrap list" id="content"></div>
     <p class="empty" id="empty" hidden>조건에 맞는 쿠폰이 없습니다. 검색어나 유형을 바꿔 보세요.</p>
+  </section>
+
+  <section class="guide" id="guide" hidden aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="results-head">
+        <button class="back" id="guide-back-btn" type="button" aria-label="이전 화면으로 돌아가기">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="results-title">
+          <h2 id="guide-title">플랫폼별 적용 방법</h2>
+          <p id="guide-sub">결제 전 쿠폰 코드 입력 및 전용 링크 사용 안내</p>
+        </div>
+        <div class="results-actions">
+          <p class="count" id="guide-count"></p>
+        </div>
+      </div>
+      <div class="chips" id="guide-zip-chips" aria-label="모음ZIP 선택"></div>
+    </div>
+    <div class="wrap guide-body" id="guide-content"></div>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <p><strong>쿠폰콕</strong>은 공개된 프로모션 정보를 모아 정리합니다. 로그인·회원가입·개인정보 수집 없이 누구나 볼 수 있습니다.</p>
-    <p>표시된 혜택과 기한은 각 플랫폼 사정에 따라 바뀔 수 있으니 결제 전 해당 사이트에서 한 번 더 확인하세요. 사용 기한이 정해지지 않은 상시 쿠폰은 “무기한”으로 표시합니다. 해외 사이트의 외화 금액은 기준 환율로 원화 환산한 어림값(약)으로 적습니다.</p>
+    <p>표시된 혜택과 기한은 각 플랫폼 사정에 따라 바뀔 수 있으니 결제 전 해당 사이트에서 한 번 더 확인하세요. 사용 기한이 정해지지 않은 상시 쿠폰은 “무기한”으로 표시하고, 만료된 쿠폰은 자동으로 숨깁니다. 해외 사이트의 외화 금액은 기준 환율로 원화 환산한 어림값(약)으로 적습니다.</p>
     <p class="muted">데이터 출처: 공개 프로모션 페이지 · 마지막 수집 <span id="updated-foot">-</span></p>
   </div>
 </footer>
+
+<button type="button" class="scroll-top" id="scroll-top" aria-label="맨 위로 이동" hidden>
+  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
 
 <div class="notice" id="notice" role="dialog" aria-modal="true" aria-labelledby="notice-text" aria-describedby="notice-sub" hidden>
   <div class="notice-card" role="document">
@@ -121,6 +188,6 @@
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="./app.js?v=20261124e" defer></script>
+<script src="./app.js?v=20261222m" defer></script>
 </body>
 </html>
