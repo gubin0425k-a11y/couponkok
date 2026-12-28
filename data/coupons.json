@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-25T16:29:40+09:00",
- "generated_date": "2026-12-25",
+ "generated_at": "2026-12-28T16:52:01+09:00",
+ "generated_date": "2026-12-28",
  "source": "https://benefitshub.co.kr",
- "count": 546,
+ "count": 541,
  "zips": [
   {
    "key": "travel",
    "label": "여행 쿠폰",
    "platforms": 15,
-   "coupons": 296
+   "coupons": 291
   },
   {
    "key": "deal",
@@ -188,7 +188,7 @@
    "page_title": "[2026년 12월] 트립닷컴 할인코드 및 항공권 쿠폰 총정리 - 혜택 창고",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "updated": "2026년 12월 1일",
-   "count": 52
+   "count": 50
   },
   {
    "id": "klook-promo-code",
@@ -198,7 +198,7 @@
    "page_title": "[2026년 12월] 클룩 할인코드 및 쿠폰 행사 총정리 - 혜택 창고",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "updated": "2026년 11월 30일",
-   "count": 86
+   "count": 85
   },
   {
    "id": "kyobobook-coupon",
@@ -258,7 +258,7 @@
    "page_title": "[2026년 12월] 마이리얼트립 할인코드 및 항공권 쿠폰 총정리 - 혜택 창고",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "updated": "2026년 11월 30일",
-   "count": 18
+   "count": 16
   },
   {
    "id": "socar-coupon",
@@ -508,7 +508,7 @@
    "link": "https://www.coupang.com/",
    "source": "https://benefitshub.co.kr/coup-code/",
    "origin": "curated",
-   "id": "coup-code-543"
+   "id": "coup-code-538"
   },
   {
    "platform_id": "coup-code",
@@ -526,7 +526,7 @@
    "link": "https://www.coupang.com/",
    "source": "https://benefitshub.co.kr/coup-code/",
    "origin": "curated",
-   "id": "coup-code-542"
+   "id": "coup-code-537"
   },
   {
    "platform_id": "coupangeats-coupon",
@@ -562,7 +562,7 @@
    "link": "https://www.coupangeats.com/",
    "source": "https://benefitshub.co.kr/coupangeats-coupon/",
    "origin": "curated",
-   "id": "coupangeats-coupon-544"
+   "id": "coupangeats-coupon-539"
   },
   {
    "platform_id": "coupangeats-coupon",
@@ -1714,7 +1714,7 @@
    "link": "https://www.musinsa.com/",
    "source": "https://benefitshub.co.kr/musinsa-promo-code/",
    "origin": "curated",
-   "id": "musinsa-promo-code-545"
+   "id": "musinsa-promo-code-540"
   },
   {
    "platform_id": "ably-coupon",
@@ -1732,7 +1732,7 @@
    "link": "https://www.a-bly.com/",
    "source": "https://benefitshub.co.kr/ably-coupon/",
    "origin": "auto",
-   "id": "ably-coupon-452"
+   "id": "ably-coupon-447"
   },
   {
    "platform_id": "ably-coupon",
@@ -1750,7 +1750,7 @@
    "link": "https://www.a-bly.com/",
    "source": "https://benefitshub.co.kr/ably-coupon/",
    "origin": "auto",
-   "id": "ably-coupon-454"
+   "id": "ably-coupon-449"
   },
   {
    "platform_id": "ably-coupon",
@@ -1768,7 +1768,7 @@
    "link": "https://www.a-bly.com/",
    "source": "https://benefitshub.co.kr/ably-coupon/",
    "origin": "auto",
-   "id": "ably-coupon-453"
+   "id": "ably-coupon-448"
   },
   {
    "platform_id": "ably-coupon",
@@ -1786,7 +1786,7 @@
    "link": "https://applink.a-bly.com/4p36mu",
    "source": "https://benefitshub.co.kr/ably-coupon/",
    "origin": "auto",
-   "id": "ably-coupon-455"
+   "id": "ably-coupon-450"
   },
   {
    "platform_id": "ably-coupon",
@@ -1804,7 +1804,7 @@
    "link": "https://applink.a-bly.com/6j1ndow",
    "source": "https://benefitshub.co.kr/ably-coupon/",
    "origin": "auto",
-   "id": "ably-coupon-451"
+   "id": "ably-coupon-446"
   },
   {
    "platform_id": "ably-coupon",
@@ -1822,7 +1822,7 @@
    "link": "https://applink.a-bly.com/4p36mu",
    "source": "https://benefitshub.co.kr/ably-coupon/",
    "origin": "auto",
-   "id": "ably-coupon-450"
+   "id": "ably-coupon-445"
   },
   {
    "platform_id": "ably-coupon",
@@ -1840,7 +1840,7 @@
    "link": "https://applink.a-bly.com/4p36mu",
    "source": "https://benefitshub.co.kr/ably-coupon/",
    "origin": "auto",
-   "id": "ably-coupon-449"
+   "id": "ably-coupon-444"
   },
   {
    "platform_id": "ohou-promo-code",
@@ -1891,7 +1891,7 @@
    "expires_at": null,
    "code": "BALOLOCY",
    "apply": "추천인 코드 간편 입력방법 → 추천인 코드 직접 입력방법",
-   "link": "https://ohou.se/normal_users/new?invite_code=BALOLOCY&utm_source=externalsharing&utm_medium=viral&airbridge_referrer=airbridge%3Dtrue%26client_id%3D122e444f-25ce-43b0-b8f2-1405cfb9a125%26event_uuid%3D19e9d40f-342a-5113-a2a5-fc7ffb67ea54%26referrer_timestamp%3D1798183777107%26channel%3Dexternalsharing%26sub_id_3%3Dviral&sub_id_3=viral&deeplink_url=ohouseapp%3A%2F%2Fohou.se%2Fnormal_users%2Fnew%3Finvite_code%3DBALOLOCY&fallback_desktop=https%3A%2F%2Fohou.se%2Fnormal_users%2Fnew%3Finvite_code%3DBALOLOCY%26utm_source%3Dexternalsharing%26utm_medium%3Dviral",
+   "link": "https://ohou.se/normal_users/new?invite_code=BALOLOCY&utm_source=externalsharing&utm_medium=viral&airbridge_referrer=airbridge%3Dtrue%26client_id%3D58b0bd69-8c91-4dfa-bc3a-9023c74995a5%26event_uuid%3D623bbc94-bb03-5e8f-84a7-cf7a10b68ee3%26referrer_timestamp%3D1798444318196%26channel%3Dexternalsharing%26sub_id_3%3Dviral&sub_id_3=viral&deeplink_url=ohouseapp%3A%2F%2Fohou.se%2Fnormal_users%2Fnew%3Finvite_code%3DBALOLOCY&fallback_desktop=https%3A%2F%2Fohou.se%2Fnormal_users%2Fnew%3Finvite_code%3DBALOLOCY%26utm_source%3Dexternalsharing%26utm_medium%3Dviral",
    "source": "https://benefitshub.co.kr/ohou-promo-code/",
    "origin": "auto",
    "id": "ohou-promo-code-95"
@@ -2074,7 +2074,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-373"
+   "id": "yanolja-promo-code-368"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2092,7 +2092,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-381"
+   "id": "yanolja-promo-code-376"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2110,7 +2110,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-375"
+   "id": "yanolja-promo-code-370"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2128,7 +2128,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-371"
+   "id": "yanolja-promo-code-366"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2146,7 +2146,7 @@
    "link": "https://3ha.in/r/662131",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-379"
+   "id": "yanolja-promo-code-374"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2164,7 +2164,7 @@
    "link": "https://3ha.in/r/662132",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-380"
+   "id": "yanolja-promo-code-375"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2182,7 +2182,7 @@
    "link": "https://3ha.in/r/662127",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-378"
+   "id": "yanolja-promo-code-373"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2200,7 +2200,7 @@
    "link": "https://3ha.in/r/662118",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-376"
+   "id": "yanolja-promo-code-371"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2218,7 +2218,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-377"
+   "id": "yanolja-promo-code-372"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2236,7 +2236,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-372"
+   "id": "yanolja-promo-code-367"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2254,7 +2254,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-392"
+   "id": "yanolja-promo-code-387"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2272,7 +2272,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-391"
+   "id": "yanolja-promo-code-386"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2290,7 +2290,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-386"
+   "id": "yanolja-promo-code-381"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2308,7 +2308,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-384"
+   "id": "yanolja-promo-code-379"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2326,7 +2326,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-383"
+   "id": "yanolja-promo-code-378"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2344,7 +2344,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-389"
+   "id": "yanolja-promo-code-384"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2362,7 +2362,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-385"
+   "id": "yanolja-promo-code-380"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2380,7 +2380,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-387"
+   "id": "yanolja-promo-code-382"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2398,7 +2398,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-388"
+   "id": "yanolja-promo-code-383"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2416,7 +2416,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-390"
+   "id": "yanolja-promo-code-385"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2434,7 +2434,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-374"
+   "id": "yanolja-promo-code-369"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2452,7 +2452,7 @@
    "link": "https://3ha.in/r/662152",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-382"
+   "id": "yanolja-promo-code-377"
   },
   {
    "platform_id": "yanolja-promo-code",
@@ -2470,7 +2470,7 @@
    "link": "https://nol.yanolja.com/",
    "source": "https://benefitshub.co.kr/yanolja-promo-code/",
    "origin": "auto",
-   "id": "yanolja-promo-code-393"
+   "id": "yanolja-promo-code-388"
   },
   {
    "platform_id": "kurly-promo-code",
@@ -2560,7 +2560,7 @@
    "link": "https://zigzag.kr/",
    "source": "https://benefitshub.co.kr/zigzag-coupon/",
    "origin": "auto",
-   "id": "zigzag-coupon-441"
+   "id": "zigzag-coupon-436"
   },
   {
    "platform_id": "zigzag-coupon",
@@ -2578,7 +2578,7 @@
    "link": "https://zigzag.kr/",
    "source": "https://benefitshub.co.kr/zigzag-coupon/",
    "origin": "auto",
-   "id": "zigzag-coupon-447"
+   "id": "zigzag-coupon-442"
   },
   {
    "platform_id": "zigzag-coupon",
@@ -2596,7 +2596,7 @@
    "link": "https://zigzag.kr/",
    "source": "https://benefitshub.co.kr/zigzag-coupon/",
    "origin": "auto",
-   "id": "zigzag-coupon-446"
+   "id": "zigzag-coupon-441"
   },
   {
    "platform_id": "zigzag-coupon",
@@ -2614,7 +2614,7 @@
    "link": "https://zigzag.kr/",
    "source": "https://benefitshub.co.kr/zigzag-coupon/",
    "origin": "auto",
-   "id": "zigzag-coupon-445"
+   "id": "zigzag-coupon-440"
   },
   {
    "platform_id": "zigzag-coupon",
@@ -2632,7 +2632,7 @@
    "link": "https://zigzag.kr/",
    "source": "https://benefitshub.co.kr/zigzag-coupon/",
    "origin": "auto",
-   "id": "zigzag-coupon-442"
+   "id": "zigzag-coupon-437"
   },
   {
    "platform_id": "zigzag-coupon",
@@ -2650,7 +2650,7 @@
    "link": "https://zigzag.kr/",
    "source": "https://benefitshub.co.kr/zigzag-coupon/",
    "origin": "auto",
-   "id": "zigzag-coupon-448"
+   "id": "zigzag-coupon-443"
   },
   {
    "platform_id": "zigzag-coupon",
@@ -2668,7 +2668,7 @@
    "link": "https://zigzag.kr/",
    "source": "https://benefitshub.co.kr/zigzag-coupon/",
    "origin": "auto",
-   "id": "zigzag-coupon-444"
+   "id": "zigzag-coupon-439"
   },
   {
    "platform_id": "zigzag-coupon",
@@ -2686,7 +2686,7 @@
    "link": "https://zigzag.kr/",
    "source": "https://benefitshub.co.kr/zigzag-coupon/",
    "origin": "auto",
-   "id": "zigzag-coupon-443"
+   "id": "zigzag-coupon-438"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2704,7 +2704,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-200"
+   "id": "agoda-promo-code-198"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2722,7 +2722,7 @@
    "link": "https://www.agoda.com/ko-kr/PrestigeSavingsKA?pcs=1&amp;cid=1919555",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-198"
+   "id": "agoda-promo-code-196"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2740,7 +2740,7 @@
    "link": "https://www.agoda.com/ko-kr/c/affiliatepromo?cid=1919555",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-197"
+   "id": "agoda-promo-code-195"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2758,7 +2758,7 @@
    "link": "https://www.agoda.com/ko-kr/AmazingShenzhenCN?pcs=1&amp;cid=1919555",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-199"
+   "id": "agoda-promo-code-197"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2776,7 +2776,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-204"
+   "id": "agoda-promo-code-202"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2794,7 +2794,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-203"
+   "id": "agoda-promo-code-201"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2812,7 +2812,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-201"
+   "id": "agoda-promo-code-199"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2830,7 +2830,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-202"
+   "id": "agoda-promo-code-200"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2848,7 +2848,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-207"
+   "id": "agoda-promo-code-205"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2866,7 +2866,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-208"
+   "id": "agoda-promo-code-206"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2884,7 +2884,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-205"
+   "id": "agoda-promo-code-203"
   },
   {
    "platform_id": "agoda-promo-code",
@@ -2902,7 +2902,7 @@
    "link": "https://www.agoda.com/ko-kr/",
    "source": "https://benefitshub.co.kr/agoda-promo-code/",
    "origin": "auto",
-   "id": "agoda-promo-code-206"
+   "id": "agoda-promo-code-204"
   },
   {
    "platform_id": "auction-coupon",
@@ -3019,42 +3019,6 @@
    "zip": "travel",
    "type": "member",
    "section": "인플루언서 항공권",
-   "benefit": "마카오 항공권 5만원 할인",
-   "condition": "",
-   "expiry": "2026.12.26까지",
-   "expires_at": "2026-12-26",
-   "code": "CXJFCFYXLQ",
-   "apply": "결제 페이지에서 할인 코드 입력란에 붙여넣기를 선택합니다",
-   "link": "https://kr.trip.com/",
-   "source": "https://benefitshub.co.kr/trip-promo-code/",
-   "origin": "auto",
-   "id": "trip-promo-code-150"
-  },
-  {
-   "platform_id": "trip-promo-code",
-   "platform": "트립닷컴",
-   "category": "travel",
-   "zip": "travel",
-   "type": "member",
-   "section": "인플루언서 호텔",
-   "benefit": "마카오 호텔 4만원 할인",
-   "condition": "",
-   "expiry": "2026.12.26까지",
-   "expires_at": "2026-12-26",
-   "code": "VWAYLFRUNC",
-   "apply": "결제 페이지에서 할인 코드 입력란에 붙여넣기를 선택합니다",
-   "link": "https://kr.trip.com/",
-   "source": "https://benefitshub.co.kr/trip-promo-code/",
-   "origin": "auto",
-   "id": "trip-promo-code-147"
-  },
-  {
-   "platform_id": "trip-promo-code",
-   "platform": "트립닷컴",
-   "category": "travel",
-   "zip": "travel",
-   "type": "member",
-   "section": "인플루언서 항공권",
    "benefit": "모든 항공권 3% 할인 (최대 1만2천원 할인)",
    "condition": "",
    "expiry": "2026.12.31까지",
@@ -3064,7 +3028,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-148"
+   "id": "trip-promo-code-147"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3118,7 +3082,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-149"
+   "id": "trip-promo-code-148"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3136,7 +3100,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-159"
+   "id": "trip-promo-code-157"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3154,7 +3118,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-158"
+   "id": "trip-promo-code-156"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3172,7 +3136,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-155"
+   "id": "trip-promo-code-153"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3190,7 +3154,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-153"
+   "id": "trip-promo-code-151"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3208,7 +3172,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-157"
+   "id": "trip-promo-code-155"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3226,7 +3190,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-154"
+   "id": "trip-promo-code-152"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3244,7 +3208,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-156"
+   "id": "trip-promo-code-154"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3262,7 +3226,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-169"
+   "id": "trip-promo-code-167"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3280,7 +3244,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-170"
+   "id": "trip-promo-code-168"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3298,7 +3262,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-162"
+   "id": "trip-promo-code-160"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3316,7 +3280,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-163"
+   "id": "trip-promo-code-161"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3334,7 +3298,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-164"
+   "id": "trip-promo-code-162"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3352,7 +3316,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-165"
+   "id": "trip-promo-code-163"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3370,7 +3334,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-160"
+   "id": "trip-promo-code-158"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3388,7 +3352,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-167"
+   "id": "trip-promo-code-165"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3406,7 +3370,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-166"
+   "id": "trip-promo-code-164"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3424,7 +3388,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-168"
+   "id": "trip-promo-code-166"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3442,7 +3406,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-161"
+   "id": "trip-promo-code-159"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3460,7 +3424,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-176"
+   "id": "trip-promo-code-174"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3478,7 +3442,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-190"
+   "id": "trip-promo-code-188"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3496,7 +3460,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-184"
+   "id": "trip-promo-code-182"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3514,7 +3478,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-173"
+   "id": "trip-promo-code-171"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3532,7 +3496,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-187"
+   "id": "trip-promo-code-185"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3550,7 +3514,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-196"
+   "id": "trip-promo-code-194"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3568,7 +3532,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-178"
+   "id": "trip-promo-code-176"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3586,7 +3550,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-172"
+   "id": "trip-promo-code-170"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3604,7 +3568,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-188"
+   "id": "trip-promo-code-186"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3622,7 +3586,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-194"
+   "id": "trip-promo-code-192"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3640,7 +3604,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-180"
+   "id": "trip-promo-code-178"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3658,7 +3622,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-171"
+   "id": "trip-promo-code-169"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3676,7 +3640,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-174"
+   "id": "trip-promo-code-172"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3694,7 +3658,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-179"
+   "id": "trip-promo-code-177"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3712,7 +3676,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-185"
+   "id": "trip-promo-code-183"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3730,7 +3694,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-189"
+   "id": "trip-promo-code-187"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3748,7 +3712,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-195"
+   "id": "trip-promo-code-193"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3766,7 +3730,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-182"
+   "id": "trip-promo-code-180"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3784,7 +3748,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-181"
+   "id": "trip-promo-code-179"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3802,7 +3766,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-177"
+   "id": "trip-promo-code-175"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3820,7 +3784,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-175"
+   "id": "trip-promo-code-173"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3838,7 +3802,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-186"
+   "id": "trip-promo-code-184"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3856,7 +3820,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-183"
+   "id": "trip-promo-code-181"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3874,7 +3838,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-151"
+   "id": "trip-promo-code-149"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3892,7 +3856,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-152"
+   "id": "trip-promo-code-150"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3910,7 +3874,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-193"
+   "id": "trip-promo-code-191"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3928,7 +3892,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-191"
+   "id": "trip-promo-code-189"
   },
   {
    "platform_id": "trip-promo-code",
@@ -3946,7 +3910,7 @@
    "link": "https://kr.trip.com/",
    "source": "https://benefitshub.co.kr/trip-promo-code/",
    "origin": "auto",
-   "id": "trip-promo-code-192"
+   "id": "trip-promo-code-190"
   },
   {
    "platform_id": "klook-promo-code",
@@ -3964,7 +3928,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-262"
+   "id": "klook-promo-code-260"
   },
   {
    "platform_id": "klook-promo-code",
@@ -3982,7 +3946,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-263"
+   "id": "klook-promo-code-261"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4000,7 +3964,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-245"
+   "id": "klook-promo-code-243"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4018,7 +3982,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-246"
+   "id": "klook-promo-code-244"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4036,7 +4000,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-244"
+   "id": "klook-promo-code-242"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4054,7 +4018,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/shanghaidisneyland/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-241"
+   "id": "klook-promo-code-239"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4072,7 +4036,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/klookmonday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-240"
+   "id": "klook-promo-code-238"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4090,7 +4054,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/urgentleave/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-239"
+   "id": "klook-promo-code-237"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4108,7 +4072,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/followmechina/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-242"
+   "id": "klook-promo-code-240"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4126,7 +4090,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/dealhighlights/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-238"
+   "id": "klook-promo-code-236"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4144,7 +4108,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/hkholiday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-243"
+   "id": "klook-promo-code-241"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4162,7 +4126,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-313"
+   "id": "klook-promo-code-310"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4180,7 +4144,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-310"
+   "id": "klook-promo-code-307"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4198,7 +4162,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-311"
+   "id": "klook-promo-code-308"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4216,7 +4180,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-309"
+   "id": "klook-promo-code-306"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4234,7 +4198,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-312"
+   "id": "klook-promo-code-309"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4252,7 +4216,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/kbeupromotion26/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-317"
+   "id": "klook-promo-code-314"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4270,7 +4234,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/kbeupromotion26/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-314"
+   "id": "klook-promo-code-311"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4288,7 +4252,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/kbeupromotion26/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-319"
+   "id": "klook-promo-code-316"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4306,7 +4270,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/kbeupromotion26/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-315"
+   "id": "klook-promo-code-312"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4324,7 +4288,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/unionpay_2026/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-321"
+   "id": "klook-promo-code-318"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4342,7 +4306,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/unionpay_2026/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-320"
+   "id": "klook-promo-code-317"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4360,7 +4324,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/kbeupromotion26/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-316"
+   "id": "klook-promo-code-313"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4378,7 +4342,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/kbeupromotion26/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-318"
+   "id": "klook-promo-code-315"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4396,7 +4360,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-247"
+   "id": "klook-promo-code-245"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4414,7 +4378,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-248"
+   "id": "klook-promo-code-246"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4432,7 +4396,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-249"
+   "id": "klook-promo-code-247"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4450,7 +4414,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-271"
+   "id": "klook-promo-code-268"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4468,7 +4432,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-289"
+   "id": "klook-promo-code-286"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4486,7 +4450,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-274"
+   "id": "klook-promo-code-271"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4504,7 +4468,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-280"
+   "id": "klook-promo-code-277"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4522,7 +4486,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-285"
+   "id": "klook-promo-code-282"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4540,7 +4504,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-286"
+   "id": "klook-promo-code-283"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4558,7 +4522,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-272"
+   "id": "klook-promo-code-269"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4576,7 +4540,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-261"
+   "id": "klook-promo-code-259"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4594,7 +4558,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-259"
+   "id": "klook-promo-code-257"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4612,7 +4576,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-277"
+   "id": "klook-promo-code-274"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4630,7 +4594,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-269"
+   "id": "klook-promo-code-266"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4648,7 +4612,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-288"
+   "id": "klook-promo-code-285"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4666,7 +4630,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-250"
+   "id": "klook-promo-code-248"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4684,7 +4648,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-251"
+   "id": "klook-promo-code-249"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4702,7 +4666,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-252"
+   "id": "klook-promo-code-250"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4720,7 +4684,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-253"
+   "id": "klook-promo-code-251"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4738,7 +4702,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-275"
+   "id": "klook-promo-code-272"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4756,7 +4720,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-287"
+   "id": "klook-promo-code-284"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4774,7 +4738,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-290"
+   "id": "klook-promo-code-287"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4792,7 +4756,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-291"
+   "id": "klook-promo-code-288"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4810,7 +4774,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-256"
+   "id": "klook-promo-code-254"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4828,7 +4792,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-255"
+   "id": "klook-promo-code-253"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4846,7 +4810,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-292"
+   "id": "klook-promo-code-289"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4864,7 +4828,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-260"
+   "id": "klook-promo-code-258"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4882,7 +4846,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-268"
+   "id": "klook-promo-code-265"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4900,7 +4864,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-267"
+   "id": "klook-promo-code-264"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4918,7 +4882,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-257"
+   "id": "klook-promo-code-255"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4936,25 +4900,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-270"
-  },
-  {
-   "platform_id": "klook-promo-code",
-   "platform": "클룩",
-   "category": "travel",
-   "zip": "travel",
-   "type": "code",
-   "section": "공식",
-   "benefit": "전 품목 5% 할인",
-   "condition": "",
-   "expiry": "2026.12.31까지",
-   "expires_at": "2026-12-31",
-   "code": "MCWORLD5OFF",
-   "apply": "연결된 링크 페이지에 동일한 할인 코드가 있는 경우, 클릭해서 다운로드합니다 → [프로필 > 쿠폰] 페이지에서 할인 코드 입력란에 붙여넣기를 선택하고 등록을 누릅니다",
-   "link": "https://www.klook.com/ko/",
-   "source": "https://benefitshub.co.kr/klook-promo-code/",
-   "origin": "auto",
-   "id": "klook-promo-code-264"
+   "id": "klook-promo-code-267"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4972,7 +4918,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-282"
+   "id": "klook-promo-code-279"
   },
   {
    "platform_id": "klook-promo-code",
@@ -4990,7 +4936,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-276"
+   "id": "klook-promo-code-273"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5008,7 +4954,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-254"
+   "id": "klook-promo-code-252"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5026,7 +4972,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-279"
+   "id": "klook-promo-code-276"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5044,7 +4990,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-278"
+   "id": "klook-promo-code-275"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5062,7 +5008,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-281"
+   "id": "klook-promo-code-278"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5080,7 +5026,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-258"
+   "id": "klook-promo-code-256"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5098,7 +5044,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-273"
+   "id": "klook-promo-code-270"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5116,7 +5062,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-266"
+   "id": "klook-promo-code-263"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5134,7 +5080,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-284"
+   "id": "klook-promo-code-281"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5152,7 +5098,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-283"
+   "id": "klook-promo-code-280"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5170,7 +5116,7 @@
    "link": "https://www.klook.com/ko/",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-265"
+   "id": "klook-promo-code-262"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5188,7 +5134,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/unionpay_2026/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-322"
+   "id": "klook-promo-code-319"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5206,7 +5152,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/followmechina/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-307"
+   "id": "klook-promo-code-304"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5224,7 +5170,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/followmechina/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-306"
+   "id": "klook-promo-code-303"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5242,7 +5188,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/klookmonday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-294"
+   "id": "klook-promo-code-291"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5260,7 +5206,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/klookmonday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-293"
+   "id": "klook-promo-code-290"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5278,7 +5224,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/klookmonday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-295"
+   "id": "klook-promo-code-292"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5296,7 +5242,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/followmechina/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-305"
+   "id": "klook-promo-code-302"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5314,7 +5260,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/followmechina/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-304"
+   "id": "klook-promo-code-301"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5332,7 +5278,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/followmechina/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-308"
+   "id": "klook-promo-code-305"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5350,7 +5296,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/followmechina/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-303"
+   "id": "klook-promo-code-300"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5368,7 +5314,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/followmechina/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-302"
+   "id": "klook-promo-code-299"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5386,7 +5332,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/switchtosummer/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-296"
+   "id": "klook-promo-code-293"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5404,7 +5350,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/switchtosummer/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-297"
+   "id": "klook-promo-code-294"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5422,7 +5368,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/unionpay_2026/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-323"
+   "id": "klook-promo-code-320"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5440,7 +5386,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/hkholiday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-301"
+   "id": "klook-promo-code-298"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5458,7 +5404,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/hkholiday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-300"
+   "id": "klook-promo-code-297"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5476,7 +5422,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/hkholiday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-298"
+   "id": "klook-promo-code-295"
   },
   {
    "platform_id": "klook-promo-code",
@@ -5494,7 +5440,7 @@
    "link": "https://www.klook.com/ko/tetris/promo/hkholiday/?aid=45416",
    "source": "https://benefitshub.co.kr/klook-promo-code/",
    "origin": "auto",
-   "id": "klook-promo-code-299"
+   "id": "klook-promo-code-296"
   },
   {
    "platform_id": "kyobobook-coupon",
@@ -5728,7 +5674,7 @@
    "link": "https://www.nike.com/kr/",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-469"
+   "id": "nike-promo-code-464"
   },
   {
    "platform_id": "nike-promo-code",
@@ -5746,7 +5692,7 @@
    "link": "https://www.nike.com/kr/",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-468"
+   "id": "nike-promo-code-463"
   },
   {
    "platform_id": "nike-promo-code",
@@ -5764,7 +5710,7 @@
    "link": "https://rstyle.me/+2Qfu_8N1LJfmnJ1t43s5Bg",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-472"
+   "id": "nike-promo-code-467"
   },
   {
    "platform_id": "nike-promo-code",
@@ -5782,7 +5728,7 @@
    "link": "https://rstyle.me/+IfBYvOw4V7oiY7u1BNW99A",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-474"
+   "id": "nike-promo-code-469"
   },
   {
    "platform_id": "nike-promo-code",
@@ -5800,7 +5746,7 @@
    "link": "https://rstyle.me/+iiqX65WmCzYkywc71VYzNA",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-470"
+   "id": "nike-promo-code-465"
   },
   {
    "platform_id": "nike-promo-code",
@@ -5818,7 +5764,7 @@
    "link": "https://rstyle.me/+sqXj02aAVuW4ZhOwIlmcZw",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-473"
+   "id": "nike-promo-code-468"
   },
   {
    "platform_id": "nike-promo-code",
@@ -5836,7 +5782,7 @@
    "link": "https://rstyle.me/+RUdsTM-71doukcq_unxNZg",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-475"
+   "id": "nike-promo-code-470"
   },
   {
    "platform_id": "nike-promo-code",
@@ -5854,7 +5800,7 @@
    "link": "https://rstyle.me/+Swz6WfpCoF8kAAxoLJwKTg",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-471"
+   "id": "nike-promo-code-466"
   },
   {
    "platform_id": "nike-promo-code",
@@ -5872,7 +5818,7 @@
    "link": "https://www.nike.com/kr/",
    "source": "https://benefitshub.co.kr/nike-promo-code/",
    "origin": "auto",
-   "id": "nike-promo-code-467"
+   "id": "nike-promo-code-462"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -5890,7 +5836,7 @@
    "link": "https://www.uniqlo.com/kr/ko/",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-478"
+   "id": "uniqlo-coupon-473"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -5908,7 +5854,7 @@
    "link": "https://www.uniqlo.com/kr/ko/",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-476"
+   "id": "uniqlo-coupon-471"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -5926,7 +5872,7 @@
    "link": "https://www.uniqlo.com/kr/ko/feature/sale/men",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-484"
+   "id": "uniqlo-coupon-479"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -5944,7 +5890,7 @@
    "link": "https://www.uniqlo.com/kr/ko/feature/sale/men",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-480"
+   "id": "uniqlo-coupon-475"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -5962,7 +5908,7 @@
    "link": "https://www.uniqlo.com/kr/ko/special-feature/app",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-477"
+   "id": "uniqlo-coupon-472"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -5980,7 +5926,7 @@
    "link": "https://www.uniqlo.com/kr/ko/feature/sale/kids",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-485"
+   "id": "uniqlo-coupon-480"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -5998,7 +5944,7 @@
    "link": "https://www.uniqlo.com/kr/ko/feature/sale/women",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-483"
+   "id": "uniqlo-coupon-478"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -6016,7 +5962,7 @@
    "link": "https://www.uniqlo.com/kr/ko/feature/sale/women",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-479"
+   "id": "uniqlo-coupon-474"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -6034,7 +5980,7 @@
    "link": "https://www.uniqlo.com/kr/ko/feature/sale/baby",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-486"
+   "id": "uniqlo-coupon-481"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -6052,7 +5998,7 @@
    "link": "https://www.uniqlo.com/kr/ko/feature/sale/baby",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-482"
+   "id": "uniqlo-coupon-477"
   },
   {
    "platform_id": "uniqlo-coupon",
@@ -6070,7 +6016,7 @@
    "link": "https://www.uniqlo.com/kr/ko/feature/sale/kids",
    "source": "https://benefitshub.co.kr/uniqlo-coupon/",
    "origin": "auto",
-   "id": "uniqlo-coupon-481"
+   "id": "uniqlo-coupon-476"
   },
   {
    "platform_id": "kream-promo-code",
@@ -6088,7 +6034,7 @@
    "link": "https://kream.co.kr/",
    "source": "https://benefitshub.co.kr/kream-promo-code/",
    "origin": "auto",
-   "id": "kream-promo-code-463"
+   "id": "kream-promo-code-458"
   },
   {
    "platform_id": "kream-promo-code",
@@ -6106,7 +6052,7 @@
    "link": "https://kream.co.kr/",
    "source": "https://benefitshub.co.kr/kream-promo-code/",
    "origin": "auto",
-   "id": "kream-promo-code-466"
+   "id": "kream-promo-code-461"
   },
   {
    "platform_id": "kream-promo-code",
@@ -6124,7 +6070,7 @@
    "link": "https://kream.co.kr/",
    "source": "https://benefitshub.co.kr/kream-promo-code/",
    "origin": "auto",
-   "id": "kream-promo-code-464"
+   "id": "kream-promo-code-459"
   },
   {
    "platform_id": "kream-promo-code",
@@ -6142,7 +6088,7 @@
    "link": "https://kream.co.kr/",
    "source": "https://benefitshub.co.kr/kream-promo-code/",
    "origin": "auto",
-   "id": "kream-promo-code-465"
+   "id": "kream-promo-code-460"
   },
   {
    "platform_id": "kream-promo-code",
@@ -6160,7 +6106,7 @@
    "link": "https://kream.co.kr/event/invitation/ENFD26QJQ",
    "source": "https://benefitshub.co.kr/kream-promo-code/",
    "origin": "auto",
-   "id": "kream-promo-code-462"
+   "id": "kream-promo-code-457"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6178,7 +6124,7 @@
    "link": "https://myrealt.rip/1JC72d0",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-360"
+   "id": "myrealtrip-coupon-356"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6196,7 +6142,7 @@
    "link": "https://myrealt.rip/1JC78c6",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-362"
+   "id": "myrealtrip-coupon-358"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6214,7 +6160,7 @@
    "link": "https://myrealt.rip/1JC78c6",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-366"
+   "id": "myrealtrip-coupon-361"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6232,7 +6178,7 @@
    "link": "https://myrealt.rip/1JC76cb",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-361"
+   "id": "myrealtrip-coupon-357"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6250,7 +6196,7 @@
    "link": "https://myrealt.rip/1JC6q43",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-358"
+   "id": "myrealtrip-coupon-355"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6268,25 +6214,7 @@
    "link": "https://myrealt.rip/1JC72d0",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-365"
-  },
-  {
-   "platform_id": "myrealtrip-coupon",
-   "platform": "마이리얼트립",
-   "category": "travel",
-   "zip": "travel",
-   "type": "link",
-   "section": "진에어 12월 특가",
-   "benefit": "인천 · 부산 · 제주 출발 전 노선 최대 30% 할인",
-   "condition": "",
-   "expiry": "2026.12.27까지",
-   "expires_at": "2026-12-27",
-   "code": null,
-   "apply": "전용 링크로 접속해 쿠폰을 받은 뒤 결제",
-   "link": "https://myrealt.rip/1JC6z27",
-   "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
-   "origin": "auto",
-   "id": "myrealtrip-coupon-364"
+   "id": "myrealtrip-coupon-360"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6302,24 +6230,6 @@
    "code": null,
    "apply": "전용 링크로 접속해 쿠폰을 받은 뒤 결제",
    "link": "https://myrealt.rip/1JC6q43",
-   "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
-   "origin": "auto",
-   "id": "myrealtrip-coupon-363"
-  },
-  {
-   "platform_id": "myrealtrip-coupon",
-   "platform": "마이리얼트립",
-   "category": "travel",
-   "zip": "travel",
-   "type": "link",
-   "section": "진에어 12월 특가",
-   "benefit": "진에어 최대 30% 할인",
-   "condition": "",
-   "expiry": "2026.12.27까지",
-   "expires_at": "2026-12-27",
-   "code": null,
-   "apply": "전용 링크로 접속해 쿠폰을 받은 뒤 결제",
-   "link": "https://myrealt.rip/1JC6z27",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
    "id": "myrealtrip-coupon-359"
@@ -6340,7 +6250,7 @@
    "link": "https://myrealt.rip/C8pG86",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-369"
+   "id": "myrealtrip-coupon-364"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6358,7 +6268,7 @@
    "link": "https://myrealt.rip/C8pZ29",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-370"
+   "id": "myrealtrip-coupon-365"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6376,7 +6286,7 @@
    "link": "https://myrealt.rip/C8qW99",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-368"
+   "id": "myrealtrip-coupon-363"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6394,7 +6304,7 @@
    "link": "https://myrealt.rip/C8qA00",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-367"
+   "id": "myrealtrip-coupon-362"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6412,7 +6322,7 @@
    "link": "https://www.myrealtrip.com/",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-353"
+   "id": "myrealtrip-coupon-350"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6430,7 +6340,7 @@
    "link": "https://www.myrealtrip.com/",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-354"
+   "id": "myrealtrip-coupon-351"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6448,7 +6358,7 @@
    "link": "https://www.myrealtrip.com/",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-356"
+   "id": "myrealtrip-coupon-353"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6466,7 +6376,7 @@
    "link": "https://www.myrealtrip.com/",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-355"
+   "id": "myrealtrip-coupon-352"
   },
   {
    "platform_id": "myrealtrip-coupon",
@@ -6484,7 +6394,7 @@
    "link": "https://www.myrealtrip.com/",
    "source": "https://benefitshub.co.kr/myrealtrip-coupon/",
    "origin": "auto",
-   "id": "myrealtrip-coupon-357"
+   "id": "myrealtrip-coupon-354"
   },
   {
    "platform_id": "socar-coupon",
@@ -6502,7 +6412,7 @@
    "link": "https://www.socar.kr/",
    "source": "https://benefitshub.co.kr/socar-coupon/",
    "origin": "auto",
-   "id": "socar-coupon-438"
+   "id": "socar-coupon-433"
   },
   {
    "platform_id": "socar-coupon",
@@ -6520,7 +6430,7 @@
    "link": "https://www.socar.kr/",
    "source": "https://benefitshub.co.kr/socar-coupon/",
    "origin": "auto",
-   "id": "socar-coupon-437"
+   "id": "socar-coupon-432"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6538,7 +6448,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-411"
+   "id": "triple-promo-code-406"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6556,7 +6466,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-409"
+   "id": "triple-promo-code-404"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6574,7 +6484,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-410"
+   "id": "triple-promo-code-405"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6592,7 +6502,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-403"
+   "id": "triple-promo-code-398"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6610,7 +6520,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-406"
+   "id": "triple-promo-code-401"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6628,7 +6538,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-401"
+   "id": "triple-promo-code-396"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6646,7 +6556,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-402"
+   "id": "triple-promo-code-397"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6664,7 +6574,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-405"
+   "id": "triple-promo-code-400"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6682,7 +6592,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-407"
+   "id": "triple-promo-code-402"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6700,7 +6610,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-408"
+   "id": "triple-promo-code-403"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6718,7 +6628,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-399"
+   "id": "triple-promo-code-394"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6736,7 +6646,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-398"
+   "id": "triple-promo-code-393"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6754,7 +6664,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-397"
+   "id": "triple-promo-code-392"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6772,7 +6682,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-396"
+   "id": "triple-promo-code-391"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6790,7 +6700,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-394"
+   "id": "triple-promo-code-389"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6808,7 +6718,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-404"
+   "id": "triple-promo-code-399"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6826,7 +6736,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-395"
+   "id": "triple-promo-code-390"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6844,7 +6754,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-400"
+   "id": "triple-promo-code-395"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6862,7 +6772,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-414"
+   "id": "triple-promo-code-409"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6880,7 +6790,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-413"
+   "id": "triple-promo-code-408"
   },
   {
    "platform_id": "triple-promo-code",
@@ -6898,7 +6808,7 @@
    "link": "https://triple.guide/",
    "source": "https://benefitshub.co.kr/triple-promo-code/",
    "origin": "auto",
-   "id": "triple-promo-code-412"
+   "id": "triple-promo-code-407"
   },
   {
    "platform_id": "booking-promo-code",
@@ -6916,7 +6826,7 @@
    "link": "https://www.booking.com/",
    "source": "https://benefitshub.co.kr/booking-promo-code/",
    "origin": "auto",
-   "id": "booking-promo-code-232"
+   "id": "booking-promo-code-230"
   },
   {
    "platform_id": "booking-promo-code",
@@ -6934,7 +6844,7 @@
    "link": "https://www.booking.com/",
    "source": "https://benefitshub.co.kr/booking-promo-code/",
    "origin": "auto",
-   "id": "booking-promo-code-235"
+   "id": "booking-promo-code-233"
   },
   {
    "platform_id": "booking-promo-code",
@@ -6952,7 +6862,7 @@
    "link": "https://www.booking.com/",
    "source": "https://benefitshub.co.kr/booking-promo-code/",
    "origin": "auto",
-   "id": "booking-promo-code-234"
+   "id": "booking-promo-code-232"
   },
   {
    "platform_id": "booking-promo-code",
@@ -6970,7 +6880,7 @@
    "link": "https://www.booking.com/",
    "source": "https://benefitshub.co.kr/booking-promo-code/",
    "origin": "auto",
-   "id": "booking-promo-code-233"
+   "id": "booking-promo-code-231"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -6988,7 +6898,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-218"
+   "id": "hotels-promo-code-216"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7006,7 +6916,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-210"
+   "id": "hotels-promo-code-208"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7024,7 +6934,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-216"
+   "id": "hotels-promo-code-214"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7042,7 +6952,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-209"
+   "id": "hotels-promo-code-207"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7060,7 +6970,7 @@
    "link": "https://prf.hn/l/kVAbBaM/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-214"
+   "id": "hotels-promo-code-212"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7078,7 +6988,7 @@
    "link": "https://www.hotels.com/partnernetwork/p/fn/8xvJ9MJ/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-213"
+   "id": "hotels-promo-code-211"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7096,7 +7006,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-217"
+   "id": "hotels-promo-code-215"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7114,7 +7024,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-215"
+   "id": "hotels-promo-code-213"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7132,7 +7042,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-221"
+   "id": "hotels-promo-code-219"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7150,7 +7060,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-224"
+   "id": "hotels-promo-code-222"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7168,7 +7078,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-225"
+   "id": "hotels-promo-code-223"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7186,7 +7096,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-230"
+   "id": "hotels-promo-code-228"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7204,7 +7114,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-227"
+   "id": "hotels-promo-code-225"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7222,7 +7132,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-223"
+   "id": "hotels-promo-code-221"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7240,7 +7150,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-231"
+   "id": "hotels-promo-code-229"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7258,7 +7168,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-228"
+   "id": "hotels-promo-code-226"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7276,7 +7186,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-229"
+   "id": "hotels-promo-code-227"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7294,7 +7204,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-219"
+   "id": "hotels-promo-code-217"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7312,7 +7222,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-220"
+   "id": "hotels-promo-code-218"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7330,7 +7240,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-226"
+   "id": "hotels-promo-code-224"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7348,7 +7258,7 @@
    "link": "http://app.ac/5tnklIM63",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-212"
+   "id": "hotels-promo-code-210"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7366,7 +7276,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-222"
+   "id": "hotels-promo-code-220"
   },
   {
    "platform_id": "hotels-promo-code",
@@ -7384,7 +7294,7 @@
    "link": "https://kr.hotels.com/",
    "source": "https://benefitshub.co.kr/hotels-promo-code/",
    "origin": "auto",
-   "id": "hotels-promo-code-211"
+   "id": "hotels-promo-code-209"
   },
   {
    "platform_id": "interparktour-coupon",
@@ -7402,7 +7312,7 @@
    "link": "https://tour.interpark.com/",
    "source": "https://benefitshub.co.kr/interparktour-coupon/",
    "origin": "auto",
-   "id": "interparktour-coupon-418"
+   "id": "interparktour-coupon-413"
   },
   {
    "platform_id": "interparktour-coupon",
@@ -7420,7 +7330,7 @@
    "link": "https://tour.interpark.com/",
    "source": "https://benefitshub.co.kr/interparktour-coupon/",
    "origin": "auto",
-   "id": "interparktour-coupon-416"
+   "id": "interparktour-coupon-411"
   },
   {
    "platform_id": "interparktour-coupon",
@@ -7438,7 +7348,7 @@
    "link": "https://tour.interpark.com/",
    "source": "https://benefitshub.co.kr/interparktour-coupon/",
    "origin": "auto",
-   "id": "interparktour-coupon-422"
+   "id": "interparktour-coupon-417"
   },
   {
    "platform_id": "interparktour-coupon",
@@ -7456,7 +7366,7 @@
    "link": "https://tour.interpark.com/",
    "source": "https://benefitshub.co.kr/interparktour-coupon/",
    "origin": "auto",
-   "id": "interparktour-coupon-419"
+   "id": "interparktour-coupon-414"
   },
   {
    "platform_id": "interparktour-coupon",
@@ -7474,7 +7384,7 @@
    "link": "https://tour.interpark.com/",
    "source": "https://benefitshub.co.kr/interparktour-coupon/",
    "origin": "auto",
-   "id": "interparktour-coupon-421"
+   "id": "interparktour-coupon-416"
   },
   {
    "platform_id": "interparktour-coupon",
@@ -7492,7 +7402,7 @@
    "link": "https://tour.interpark.com/",
    "source": "https://benefitshub.co.kr/interparktour-coupon/",
    "origin": "auto",
-   "id": "interparktour-coupon-417"
+   "id": "interparktour-coupon-412"
   },
   {
    "platform_id": "interparktour-coupon",
@@ -7510,7 +7420,7 @@
    "link": "https://tour.interpark.com/",
    "source": "https://benefitshub.co.kr/interparktour-coupon/",
    "origin": "auto",
-   "id": "interparktour-coupon-415"
+   "id": "interparktour-coupon-410"
   },
   {
    "platform_id": "interparktour-coupon",
@@ -7528,7 +7438,7 @@
    "link": "https://tour.interpark.com/",
    "source": "https://benefitshub.co.kr/interparktour-coupon/",
    "origin": "auto",
-   "id": "interparktour-coupon-420"
+   "id": "interparktour-coupon-415"
   },
   {
    "platform_id": "hanatour-coupon",
@@ -7546,7 +7456,7 @@
    "link": "https://3ha.in/r/395037",
    "source": "https://benefitshub.co.kr/hanatour-coupon/",
    "origin": "auto",
-   "id": "hanatour-coupon-423"
+   "id": "hanatour-coupon-418"
   },
   {
    "platform_id": "hanatour-coupon",
@@ -7564,7 +7474,7 @@
    "link": "https://3ha.in/r/395014",
    "source": "https://benefitshub.co.kr/hanatour-coupon/",
    "origin": "auto",
-   "id": "hanatour-coupon-425"
+   "id": "hanatour-coupon-420"
   },
   {
    "platform_id": "hanatour-coupon",
@@ -7582,7 +7492,7 @@
    "link": "https://3ha.in/r/395031",
    "source": "https://benefitshub.co.kr/hanatour-coupon/",
    "origin": "auto",
-   "id": "hanatour-coupon-426"
+   "id": "hanatour-coupon-421"
   },
   {
    "platform_id": "hanatour-coupon",
@@ -7600,7 +7510,7 @@
    "link": "https://3ha.in/r/395035",
    "source": "https://benefitshub.co.kr/hanatour-coupon/",
    "origin": "auto",
-   "id": "hanatour-coupon-424"
+   "id": "hanatour-coupon-419"
   },
   {
    "platform_id": "iherb-promo-code",
@@ -7924,7 +7834,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-533"
+   "id": "shein-promo-code-528"
   },
   {
    "platform_id": "shein-promo-code",
@@ -7942,7 +7852,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-532"
+   "id": "shein-promo-code-527"
   },
   {
    "platform_id": "shein-promo-code",
@@ -7960,7 +7870,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-535"
+   "id": "shein-promo-code-530"
   },
   {
    "platform_id": "shein-promo-code",
@@ -7978,7 +7888,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-536"
+   "id": "shein-promo-code-531"
   },
   {
    "platform_id": "shein-promo-code",
@@ -7996,7 +7906,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-534"
+   "id": "shein-promo-code-529"
   },
   {
    "platform_id": "shein-promo-code",
@@ -8014,7 +7924,7 @@
    "link": "https://on.ltk.com/+zB_i-qCnncVixwI6l5PtUw",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-537"
+   "id": "shein-promo-code-532"
   },
   {
    "platform_id": "shein-promo-code",
@@ -8032,7 +7942,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-531"
+   "id": "shein-promo-code-526"
   },
   {
    "platform_id": "shein-promo-code",
@@ -8050,7 +7960,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-530"
+   "id": "shein-promo-code-525"
   },
   {
    "platform_id": "shein-promo-code",
@@ -8068,7 +7978,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-529"
+   "id": "shein-promo-code-524"
   },
   {
    "platform_id": "shein-promo-code",
@@ -8086,7 +7996,7 @@
    "link": "https://kr.shein.com/",
    "source": "https://benefitshub.co.kr/shein-promo-code/",
    "origin": "auto",
-   "id": "shein-promo-code-528"
+   "id": "shein-promo-code-523"
   },
   {
    "platform_id": "wconcept-coupon",
@@ -8104,7 +8014,7 @@
    "link": "https://www.wconcept.co.kr/",
    "source": "https://benefitshub.co.kr/wconcept-coupon/",
    "origin": "auto",
-   "id": "wconcept-coupon-461"
+   "id": "wconcept-coupon-456"
   },
   {
    "platform_id": "wconcept-coupon",
@@ -8122,7 +8032,7 @@
    "link": "https://www.wconcept.co.kr/",
    "source": "https://benefitshub.co.kr/wconcept-coupon/",
    "origin": "auto",
-   "id": "wconcept-coupon-457"
+   "id": "wconcept-coupon-452"
   },
   {
    "platform_id": "wconcept-coupon",
@@ -8140,7 +8050,7 @@
    "link": "https://rstyle.me/+XJAaSj-Xo0xi2ccEduvBdw",
    "source": "https://benefitshub.co.kr/wconcept-coupon/",
    "origin": "auto",
-   "id": "wconcept-coupon-460"
+   "id": "wconcept-coupon-455"
   },
   {
    "platform_id": "wconcept-coupon",
@@ -8158,7 +8068,7 @@
    "link": "https://rstyle.me/+szlJA_yVi7LUrEvDEFirDA",
    "source": "https://benefitshub.co.kr/wconcept-coupon/",
    "origin": "auto",
-   "id": "wconcept-coupon-459"
+   "id": "wconcept-coupon-454"
   },
   {
    "platform_id": "wconcept-coupon",
@@ -8176,7 +8086,7 @@
    "link": "https://rstyle.me/+XJAaSj-Xo0xi2ccEduvBdw",
    "source": "https://benefitshub.co.kr/wconcept-coupon/",
    "origin": "auto",
-   "id": "wconcept-coupon-456"
+   "id": "wconcept-coupon-451"
   },
   {
    "platform_id": "wconcept-coupon",
@@ -8194,7 +8104,7 @@
    "link": "https://rstyle.me/+IjTLNBZ4sgzEVk5qbBvPGg",
    "source": "https://benefitshub.co.kr/wconcept-coupon/",
    "origin": "auto",
-   "id": "wconcept-coupon-458"
+   "id": "wconcept-coupon-453"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8212,7 +8122,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-325"
+   "id": "kkday-promo-code-322"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8230,7 +8140,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-324"
+   "id": "kkday-promo-code-321"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8248,7 +8158,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-326"
+   "id": "kkday-promo-code-323"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8266,7 +8176,7 @@
    "link": "https://www.kkday.com/ko/promo/winter_theme?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-342"
+   "id": "kkday-promo-code-339"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8284,7 +8194,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-328"
+   "id": "kkday-promo-code-325"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8302,7 +8212,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-327"
+   "id": "kkday-promo-code-324"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8320,7 +8230,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-329"
+   "id": "kkday-promo-code-326"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8338,7 +8248,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-350"
+   "id": "kkday-promo-code-347"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8356,7 +8266,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-349"
+   "id": "kkday-promo-code-346"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8374,7 +8284,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-352"
+   "id": "kkday-promo-code-349"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8392,7 +8302,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-351"
+   "id": "kkday-promo-code-348"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8410,7 +8320,7 @@
    "link": "https://www.kkday.com/ko/promo/winter_theme?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-341"
+   "id": "kkday-promo-code-338"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8428,7 +8338,7 @@
    "link": "https://www.kkday.com/ko/promo/winter_theme?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-340"
+   "id": "kkday-promo-code-337"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8446,7 +8356,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-331"
+   "id": "kkday-promo-code-328"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8464,7 +8374,7 @@
    "link": "https://www.kkday.com/ko/promo/yearend-n-newyear?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-337"
+   "id": "kkday-promo-code-334"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8482,7 +8392,7 @@
    "link": "https://www.kkday.com/ko",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-330"
+   "id": "kkday-promo-code-327"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8500,7 +8410,7 @@
    "link": "https://www.kkday.com/ko/promo/yearend-n-newyear?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-332"
+   "id": "kkday-promo-code-329"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8518,7 +8428,7 @@
    "link": "https://www.kkday.com/ko/promo/yearend-n-newyear?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-333"
+   "id": "kkday-promo-code-330"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8536,7 +8446,7 @@
    "link": "https://www.kkday.com/ko/promo/yearend-n-newyear?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-335"
+   "id": "kkday-promo-code-332"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8554,7 +8464,7 @@
    "link": "https://www.kkday.com/ko/promo/go-with-the-flow-thailand?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-345"
+   "id": "kkday-promo-code-342"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8572,7 +8482,7 @@
    "link": "https://www.kkday.com/ko/promo/go-with-the-flow-thailand?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-344"
+   "id": "kkday-promo-code-341"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8590,7 +8500,7 @@
    "link": "https://www.kkday.com/ko/promo/go-with-the-flow-thailand?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-343"
+   "id": "kkday-promo-code-340"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8608,7 +8518,7 @@
    "link": "https://www.kkday.com/ko/promo/go-with-the-flow-thailand?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-346"
+   "id": "kkday-promo-code-343"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8626,7 +8536,7 @@
    "link": "https://www.kkday.com/ko/promo/go-with-the-flow-thailand?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-347"
+   "id": "kkday-promo-code-344"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8644,7 +8554,7 @@
    "link": "https://www.kkday.com/ko/promo/go-with-the-flow-thailand?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-348"
+   "id": "kkday-promo-code-345"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8662,7 +8572,7 @@
    "link": "https://www.kkday.com/ko/promo/yearend-n-newyear?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-334"
+   "id": "kkday-promo-code-331"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8680,7 +8590,7 @@
    "link": "https://www.kkday.com/ko/promo/yearend-n-newyear?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-338"
+   "id": "kkday-promo-code-335"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8698,7 +8608,7 @@
    "link": "https://www.kkday.com/ko/promo/yearend-n-newyear?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-339"
+   "id": "kkday-promo-code-336"
   },
   {
    "platform_id": "kkday-promo-code",
@@ -8716,7 +8626,7 @@
    "link": "https://www.kkday.com/ko/promo/yearend-n-newyear?cid=17242",
    "source": "https://benefitshub.co.kr/kkday-promo-code/",
    "origin": "auto",
-   "id": "kkday-promo-code-336"
+   "id": "kkday-promo-code-333"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8734,7 +8644,7 @@
    "link": "https://www2.hm.com/ko_kr/",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-492"
+   "id": "hm-promo-code-487"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8752,7 +8662,7 @@
    "link": "https://www2.hm.com/ko_kr/",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-491"
+   "id": "hm-promo-code-486"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8770,7 +8680,7 @@
    "link": "https://www2.hm.com/ko_kr/",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-490"
+   "id": "hm-promo-code-485"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8788,7 +8698,7 @@
    "link": "https://www2.hm.com/ko_kr/",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-495"
+   "id": "hm-promo-code-490"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8806,7 +8716,7 @@
    "link": "https://www2.hm.com/ko_kr/",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-494"
+   "id": "hm-promo-code-489"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8824,7 +8734,7 @@
    "link": "https://www2.hm.com/ko_kr/",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-493"
+   "id": "hm-promo-code-488"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8842,7 +8752,7 @@
    "link": "https://rstyle.me/+UjU6MP3rdpy02GRHGWNAzA",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-502"
+   "id": "hm-promo-code-497"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8860,7 +8770,7 @@
    "link": "https://rstyle.me/+Eq0P0zJBQDCCB1KcE02ELw",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-501"
+   "id": "hm-promo-code-496"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8878,7 +8788,7 @@
    "link": "https://rstyle.me/+ACy7YSFxdSlAepFx7Gogyw",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-497"
+   "id": "hm-promo-code-492"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8896,7 +8806,7 @@
    "link": "https://rstyle.me/+Io9u2o8ZBf-u7G2aohHITQ",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-489"
+   "id": "hm-promo-code-484"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8914,7 +8824,7 @@
    "link": "https://rstyle.me/+aFhKxTTzpoTrVTEyLC9qQw",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-496"
+   "id": "hm-promo-code-491"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8932,7 +8842,7 @@
    "link": "https://rstyle.me/+9oDHXWHxMzDRjox5B0iOJQ",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-488"
+   "id": "hm-promo-code-483"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8950,7 +8860,7 @@
    "link": "https://rstyle.me/+XXEEytC2HSwUmDZ8kr7SKw",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-498"
+   "id": "hm-promo-code-493"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8968,7 +8878,7 @@
    "link": "https://rstyle.me/+hCgSxYaOa3zI27eyFxhaeA",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-499"
+   "id": "hm-promo-code-494"
   },
   {
    "platform_id": "hm-promo-code",
@@ -8986,7 +8896,7 @@
    "link": "https://rstyle.me/+D0qTwM4iA0PPaxbX_kSS8w",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-503"
+   "id": "hm-promo-code-498"
   },
   {
    "platform_id": "hm-promo-code",
@@ -9004,7 +8914,7 @@
    "link": "https://rstyle.me/+t2v38OG1cX_phDa8xDYGiQ",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-500"
+   "id": "hm-promo-code-495"
   },
   {
    "platform_id": "hm-promo-code",
@@ -9022,7 +8932,7 @@
    "link": "https://www2.hm.com/ko_kr/",
    "source": "https://benefitshub.co.kr/hm-promo-code/",
    "origin": "auto",
-   "id": "hm-promo-code-487"
+   "id": "hm-promo-code-482"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9040,7 +8950,7 @@
    "link": "https://pf.kakao.com/_zxhxkpd?adid=kakao_onsite_landingpage_20200424",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-521"
+   "id": "crocs-coupon-code-516"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9058,7 +8968,7 @@
    "link": "https://pf.kakao.com/_zxhxkpd?adid=kakao_onsite_landingpage_20200424",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-518"
+   "id": "crocs-coupon-code-513"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9076,7 +8986,7 @@
    "link": "https://www.crocs.co.kr/",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-515"
+   "id": "crocs-coupon-code-510"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9094,7 +9004,7 @@
    "link": "https://www.crocs.co.kr/",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-520"
+   "id": "crocs-coupon-code-515"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9112,7 +9022,7 @@
    "link": "http://app.ac/jj67aia83",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-525"
+   "id": "crocs-coupon-code-520"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9130,7 +9040,7 @@
    "link": "https://www.crocs.co.kr/",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-517"
+   "id": "crocs-coupon-code-512"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9148,7 +9058,7 @@
    "link": "http://app.ac/DqGwN8243",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-519"
+   "id": "crocs-coupon-code-514"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9166,7 +9076,7 @@
    "link": "http://app.ac/Lj67aga63",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-523"
+   "id": "crocs-coupon-code-518"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9184,7 +9094,7 @@
    "link": "http://app.ac/eEroQPS73",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-522"
+   "id": "crocs-coupon-code-517"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9202,7 +9112,7 @@
    "link": "http://app.ac/0twUjwM03",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-527"
+   "id": "crocs-coupon-code-522"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9220,7 +9130,7 @@
    "link": "http://app.ac/5E6PuYS03",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-516"
+   "id": "crocs-coupon-code-511"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9238,7 +9148,7 @@
    "link": "http://app.ac/DqGwN8243",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-526"
+   "id": "crocs-coupon-code-521"
   },
   {
    "platform_id": "crocs-coupon-code",
@@ -9256,7 +9166,7 @@
    "link": "http://app.ac/obMh3Il53",
    "source": "https://benefitshub.co.kr/crocs-coupon-code/",
    "origin": "auto",
-   "id": "crocs-coupon-code-524"
+   "id": "crocs-coupon-code-519"
   },
   {
    "platform_id": "cjmarket-coupon",
@@ -9415,7 +9325,7 @@
    "expires_at": null,
    "code": "CJBENE",
    "apply": "이동한 페이지에서 [쿠폰 다운받기]를 클릭합니다",
-   "link": "https://www.cjthemarket.com/common/lpfront?a_id=A100687356&m_id=cjbrand&p_id=29969729iQpyT0&l_id=9999&l_cd1=3&l_cd2=0&rd=30&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fevent%2Fgiftset%2Fseollal&dev_id=&advertising_id=&app_id=&idfa=&dl=&kw=&lpfront_url=https%3A%2F%2Fwww.cjthemarket.com%2Fcommon%2Flpfront&s=",
+   "link": "https://www.cjthemarket.com/common/lpfront?a_id=A100687356&m_id=cjbrand&p_id=29974071iQLwoR&l_id=9999&l_cd1=3&l_cd2=0&rd=30&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fevent%2Fgiftset%2Fseollal&dev_id=&advertising_id=&app_id=&idfa=&dl=&kw=&lpfront_url=https%3A%2F%2Fwww.cjthemarket.com%2Fcommon%2Flpfront&s=",
    "source": "https://benefitshub.co.kr/cjmarket-coupon/",
    "origin": "auto",
    "id": "cjmarket-coupon-125"
@@ -9436,7 +9346,7 @@
    "link": "https://www.expedia.co.kr/",
    "source": "https://benefitshub.co.kr/expedia-promo-code/",
    "origin": "auto",
-   "id": "expedia-promo-code-237"
+   "id": "expedia-promo-code-235"
   },
   {
    "platform_id": "expedia-promo-code",
@@ -9454,7 +9364,7 @@
    "link": "https://www.expedia.co.kr/",
    "source": "https://benefitshub.co.kr/expedia-promo-code/",
    "origin": "auto",
-   "id": "expedia-promo-code-236"
+   "id": "expedia-promo-code-234"
   },
   {
    "platform_id": "casetify-promo-code",
@@ -9598,7 +9508,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-433"
+   "id": "jejupass-promo-code-428"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9616,7 +9526,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-432"
+   "id": "jejupass-promo-code-427"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9634,7 +9544,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-431"
+   "id": "jejupass-promo-code-426"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9652,7 +9562,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-435"
+   "id": "jejupass-promo-code-430"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9670,7 +9580,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-434"
+   "id": "jejupass-promo-code-429"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9688,7 +9598,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-428"
+   "id": "jejupass-promo-code-423"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9706,7 +9616,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-430"
+   "id": "jejupass-promo-code-425"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9724,7 +9634,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-429"
+   "id": "jejupass-promo-code-424"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9742,7 +9652,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-436"
+   "id": "jejupass-promo-code-431"
   },
   {
    "platform_id": "jejupass-promo-code",
@@ -9760,7 +9670,7 @@
    "link": "https://www.jejupass.com/",
    "source": "https://benefitshub.co.kr/jejupass-promo-code/",
    "origin": "auto",
-   "id": "jejupass-promo-code-427"
+   "id": "jejupass-promo-code-422"
   },
   {
    "platform_id": "pet-friends-code",
@@ -10030,7 +9940,7 @@
    "link": "https://on.ltk.com/+Dinlj4QO_mh3qY4qLH8b8w",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-514"
+   "id": "cos-promo-code-509"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10048,7 +9958,7 @@
    "link": "https://on.ltk.com/+X9Tvx9OfKFUSa63vsK-cDw",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-513"
+   "id": "cos-promo-code-508"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10066,7 +9976,7 @@
    "link": "https://on.ltk.com/+Dinlj4QO_mh3qY4qLH8b8w",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-512"
+   "id": "cos-promo-code-507"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10084,7 +9994,7 @@
    "link": "https://on.ltk.com/+X9Tvx9OfKFUSa63vsK-cDw",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-511"
+   "id": "cos-promo-code-506"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10102,7 +10012,7 @@
    "link": "https://www.cos.com/ko-kr",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-507"
+   "id": "cos-promo-code-502"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10120,7 +10030,7 @@
    "link": "https://www.cos.com/ko-kr",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-508"
+   "id": "cos-promo-code-503"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10138,7 +10048,7 @@
    "link": "https://www.cos.com/ko-kr",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-509"
+   "id": "cos-promo-code-504"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10156,7 +10066,7 @@
    "link": "https://rstyle.me/+BhpdkQOsoA7wnFri4LPt7A",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-510"
+   "id": "cos-promo-code-505"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10174,7 +10084,7 @@
    "link": "https://www.cos.com/ko-kr",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-504"
+   "id": "cos-promo-code-499"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10192,7 +10102,7 @@
    "link": "https://www.cos.com/ko-kr",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-505"
+   "id": "cos-promo-code-500"
   },
   {
    "platform_id": "cos-promo-code",
@@ -10210,7 +10120,7 @@
    "link": "https://www.cos.com/ko-kr",
    "source": "https://benefitshub.co.kr/cos-promo-code/",
    "origin": "auto",
-   "id": "cos-promo-code-506"
+   "id": "cos-promo-code-501"
   },
   {
    "platform_id": "lululemon-promo-code",
@@ -10228,7 +10138,7 @@
    "link": "https://rstyle.me/+3_Ek9cTxkJzAl6ycAEUiCg",
    "source": "https://benefitshub.co.kr/lululemon-promo-code/",
    "origin": "auto",
-   "id": "lululemon-promo-code-538"
+   "id": "lululemon-promo-code-533"
   },
   {
    "platform_id": "lululemon-promo-code",
@@ -10246,7 +10156,7 @@
    "link": "https://rstyle.me/+s_q44IbtxoHJYUEuEgyC8g",
    "source": "https://benefitshub.co.kr/lululemon-promo-code/",
    "origin": "auto",
-   "id": "lululemon-promo-code-539"
+   "id": "lululemon-promo-code-534"
   },
   {
    "platform_id": "lululemon-promo-code",
@@ -10264,7 +10174,7 @@
    "link": "https://rstyle.me/+WK5I1s1z7reebonigqQKtA",
    "source": "https://benefitshub.co.kr/lululemon-promo-code/",
    "origin": "auto",
-   "id": "lululemon-promo-code-541"
+   "id": "lululemon-promo-code-536"
   },
   {
    "platform_id": "lululemon-promo-code",
@@ -10282,7 +10192,7 @@
    "link": "https://rstyle.me/+hUAWhiJFYnVhe2Pd-qAHFQ",
    "source": "https://benefitshub.co.kr/lululemon-promo-code/",
    "origin": "auto",
-   "id": "lululemon-promo-code-540"
+   "id": "lululemon-promo-code-535"
   },
   {
    "platform_id": "usimsa-coupon",
@@ -10300,7 +10210,7 @@
    "link": "https://usimsa.com/",
    "source": "https://benefitshub.co.kr/usimsa-coupon/",
    "origin": "auto",
-   "id": "usimsa-coupon-439"
+   "id": "usimsa-coupon-434"
   },
   {
    "platform_id": "usimsa-coupon",
@@ -10318,7 +10228,7 @@
    "link": "https://usimsa.com/",
    "source": "https://benefitshub.co.kr/usimsa-coupon/",
    "origin": "auto",
-   "id": "usimsa-coupon-440"
+   "id": "usimsa-coupon-435"
   }
  ],
  "validation": {
