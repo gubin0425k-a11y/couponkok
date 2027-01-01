@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""쿠폰콕 데이터 수집 스크립트.
+"""Shap Blue 데이터 수집 스크립트.
 
 공개 소스(benefitshub.co.kr 의 카테고리/플랫폼 페이지)를 직접 읽어
 표 형태의 쿠폰 데이터를 뽑아 data/coupons.json 을 만든다.
@@ -52,7 +52,7 @@ from platforms import (  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 CACHE_DIR = os.path.join(ROOT, ".cache")
-UA = "Mozilla/5.0 (compatible; CouponKokBot/1.0; +https://github.com/gubin0425k-a11y/couponkok)"
+UA = "Mozilla/5.0 (compatible; ShapBlueBot/1.0; +https://github.com/gubin0425k-a11y/couponkok)"
 KST = dt.timezone(dt.timedelta(hours=9))
 NO_EXPIRY = "무기한"
 
