@@ -14,22 +14,22 @@
   --tray: #f5f5f7;
   --surface: #f1f2f5;
   --surface-hover: #e8eaef;
-  --accent: #2c55e8;
-  --accent-hi: #426bff;
-  --accent-lo: #2044c9;
-  --accent-soft: rgba(44, 85, 232, .085);
-  --accent-border: rgba(44, 85, 232, .26);
-  --accent-shadow: 0 6px 16px -4px rgba(44, 85, 232, .34);
+  --accent: #3182f6;
+  --accent-hi: #4b95ff;
+  --accent-lo: #1b64da;
+  --accent-soft: rgba(49, 130, 246, .09);
+  --accent-border: rgba(49, 130, 246, .28);
+  --accent-shadow: 0 6px 16px -4px rgba(49, 130, 246, .36);
   --code-bg: #f6f8ff;
-  --code-border: rgba(44, 85, 232, .26);
+  --code-border: rgba(49, 130, 246, .28);
   --code-ink: #1b2c63;
   --star: #e59a16;
   --urgent-bg: #fee2e2;
   --urgent-ink: #b91c1c;
   --soon-bg: #ffedd5;
   --soon-ink: #c2410c;
-  --week-bg: #eaf0ff;
-  --week-ink: #2c55e8;
+  --week-bg: #eaf2ff;
+  --week-ink: #3182f6;
   --radius: 18px;
   --shadow: 0 1px 2px rgba(15, 20, 32, .04), 0 12px 32px -12px rgba(15, 20, 32, .10);
   --shadow-hover: 0 2px 6px rgba(15, 20, 32, .05), 0 20px 44px -16px rgba(15, 20, 32, .16);
@@ -46,7 +46,7 @@
   --line-strong: rgba(255, 255, 255, .13);
   --line-hover: rgba(255, 255, 255, .18);
   --bg: #090b10;
-  --bg-glow-1: rgba(88, 128, 255, .14);
+  --bg-glow-1: rgba(49, 130, 246, .16);
   --bg-glow-2: rgba(186, 148, 86, .08);
   --header-bg: rgba(9, 11, 16, .78);
   --card: #121620;
@@ -54,22 +54,22 @@
   --tray: rgba(255, 255, 255, .032);
   --surface: rgba(255, 255, 255, .055);
   --surface-hover: rgba(255, 255, 255, .095);
-  --accent: #5e86ff;
-  --accent-hi: #779bff;
-  --accent-lo: #446ae8;
-  --accent-soft: rgba(94, 134, 255, .14);
-  --accent-border: rgba(94, 134, 255, .36);
-  --accent-shadow: 0 8px 22px -6px rgba(78, 118, 255, .42);
-  --code-bg: rgba(94, 134, 255, .08);
-  --code-border: rgba(132, 164, 255, .30);
+  --accent: #4b95ff;
+  --accent-hi: #6da8ff;
+  --accent-lo: #3182f6;
+  --accent-soft: rgba(75, 149, 255, .14);
+  --accent-border: rgba(75, 149, 255, .36);
+  --accent-shadow: 0 8px 22px -6px rgba(49, 130, 246, .45);
+  --code-bg: rgba(75, 149, 255, .08);
+  --code-border: rgba(132, 178, 255, .30);
   --code-ink: #dfe8ff;
   --star: #fbbf24;
   --urgent-bg: rgba(239, 68, 68, .18);
   --urgent-ink: #fca5a5;
   --soon-bg: rgba(249, 115, 22, .18);
   --soon-ink: #fdba74;
-  --week-bg: rgba(94, 134, 255, .18);
-  --week-ink: #a2beff;
+  --week-bg: rgba(75, 149, 255, .18);
+  --week-ink: #a2c7ff;
   --shadow: 0 1px 0 inset rgba(255, 255, 255, .06), 0 14px 36px -14px rgba(0, 0, 0, .65);
   --shadow-hover: 0 1px 0 inset rgba(255, 255, 255, .10), 0 24px 48px -16px rgba(0, 0, 0, .78);
   --card-shadow: 0 1px 0 inset rgba(255, 255, 255, .05), 0 10px 26px -14px rgba(0, 0, 0, .55);
@@ -136,9 +136,10 @@ img, svg { max-width: 100%; }
 .brand-mark {
   display: grid; place-items: center; flex: none;
   width: 36px; height: 36px; border-radius: 11px;
-  background: linear-gradient(145deg, var(--accent-hi), var(--accent-lo));
+  background: #3182F6;
   color: #fff;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 6px 16px -6px rgba(44, 85, 232, .55);
+  font-size: 16px; font-weight: 800; letter-spacing: -0.05em; line-height: 1;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 6px 16px -6px rgba(49, 130, 246, .58);
 }
 .brand-text { display: flex; flex-direction: column; min-width: 0; }
 .brand-name { font-size: 17.5px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.18; }
