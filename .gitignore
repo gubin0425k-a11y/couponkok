@@ -1,4 +1,7 @@
 .cache/
-pages/
 __pycache__/
 *.pyc
+node_modules/
+dist/
+.ait/
+*.ait

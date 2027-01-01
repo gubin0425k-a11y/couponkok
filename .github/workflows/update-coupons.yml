@@ -1,4 +1,4 @@
-name: 쿠폰 데이터 자동 업데이트
+name: Shap Blue 쿠폰 카탈로그 정기 점검 및 업데이트
 
 on:
   schedule:
@@ -24,20 +24,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: 쿠폰 수집
+      - name: 자체 카탈로그 빌드 및 만료 쿠폰 정리
         run: python scripts/update_coupons.py
 
-      - name: 데이터 검증
+      - name: 앱인토스 정책·데이터 검증
         run: python scripts/update_coupons.py --check
 
       - name: 변경분 커밋
         run: |
-          git config user.name "couponkok-bot"
+          git config user.name "shap-blue-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/coupons.json sitemap.xml
           if git diff --staged --quiet; then
             echo "변경 없음"
           else
-            git commit -m "chore: 쿠폰 데이터 업데이트 ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git commit -m "chore: 쿠폰 카탈로그 정기 갱신 ($(date -u '+%Y-%m-%d %H:%M UTC'))"
             git push
           fi
