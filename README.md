@@ -59,3 +59,9 @@ python3 -m http.server 8000            # http://localhost:8000
 ## 주의
 
 표시된 혜택·기한은 각 플랫폼 사정에 따라 바뀔 수 있습니다. 결제 전 해당 사이트에서 다시 확인하세요.
+
+## 저작권 (Copyright)
+
+© 2027 Shap Blue (`gubin0425k-a11y`). All rights reserved.
+
+본 레포지토리의 소스코드, UI/UX 디자인, 브랜드명(`Shap Blue`), 로고 및 아이콘은 저작권법에 의해 보호됩니다. 저작권자의 사전 서면 동의 없이 무단 복제·수정·재배포·상업적 이용을 금지합니다. 자세한 내용은 [LICENSE](./LICENSE) 파일을 참고하세요.
