@@ -1,0 +1,22 @@
+{
+  "name": "shap-blue",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shap Blue — 조건 맞춘 할인코드·공식 혜택 모음 (Apps in Toss WebView Mini-App)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "ait:build": "vite build && ait build",
+    "ait:deploy": "vite build && ait deploy",
+    "check:data": "python3 scripts/update_coupons.py --check",
+    "update:data": "python3 scripts/update_coupons.py"
+  },
+  "dependencies": {
+    "@apps-in-toss/web-framework": "^3.13.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vite": "^6.2.0"
+  }
+}

@@ -38,48 +38,23 @@
   --pad: clamp(16px, 4vw, 32px);
 }
 
-:root[data-theme="dark"] {
-  --ink: #f3f5fa;
-  --ink-2: #b9c1d3;
-  --muted: #7f899e;
-  --line: rgba(255, 255, 255, .075);
-  --line-strong: rgba(255, 255, 255, .13);
-  --line-hover: rgba(255, 255, 255, .18);
-  --bg: #090b10;
-  --bg-glow-1: rgba(49, 130, 246, .16);
-  --bg-glow-2: rgba(186, 148, 86, .08);
-  --header-bg: rgba(9, 11, 16, .78);
-  --card: #121620;
-  --card-top-sheen: rgba(255, 255, 255, .07);
-  --tray: rgba(255, 255, 255, .032);
-  --surface: rgba(255, 255, 255, .055);
-  --surface-hover: rgba(255, 255, 255, .095);
-  --accent: #4b95ff;
-  --accent-hi: #6da8ff;
-  --accent-lo: #3182f6;
-  --accent-soft: rgba(75, 149, 255, .14);
-  --accent-border: rgba(75, 149, 255, .36);
-  --accent-shadow: 0 8px 22px -6px rgba(49, 130, 246, .45);
-  --code-bg: rgba(75, 149, 255, .08);
-  --code-border: rgba(132, 178, 255, .30);
-  --code-ink: #dfe8ff;
-  --star: #fbbf24;
-  --urgent-bg: rgba(239, 68, 68, .18);
-  --urgent-ink: #fca5a5;
-  --soon-bg: rgba(249, 115, 22, .18);
-  --soon-ink: #fdba74;
-  --week-bg: rgba(75, 149, 255, .18);
-  --week-ink: #a2c7ff;
-  --shadow: 0 1px 0 inset rgba(255, 255, 255, .06), 0 14px 36px -14px rgba(0, 0, 0, .65);
-  --shadow-hover: 0 1px 0 inset rgba(255, 255, 255, .10), 0 24px 48px -16px rgba(0, 0, 0, .78);
-  --card-shadow: 0 1px 0 inset rgba(255, 255, 255, .05), 0 10px 26px -14px rgba(0, 0, 0, .55);
-  --card-shadow-hover: 0 1px 0 inset rgba(255, 255, 255, .09), 0 20px 40px -16px rgba(0, 0, 0, .72);
-}
-
 * { box-sizing: border-box; }
 
-html { overflow-x: clip; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-body { overflow-x: hidden; overflow-x: clip; }
+html {
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  touch-action: manipulation;
+}
+body { overflow-x: hidden; overflow-x: clip; touch-action: manipulation; }
+
+/* 앱인토스(Toss WebView) 환경에서는 토스 기본 네비게이션 바와 중복되는 상단 로고·자체 뒤로가기 버튼을 숨긴다 */
+:root[data-ait="1"] .header-inner { display: none; }
+:root[data-ait="1"] .searchbar { padding-top: 10px; }
+:root[data-ait="1"] #back-btn,
+:root[data-ait="1"] #guide-back-btn { display: none; }
+:root[data-ait="1"] .site-footer { padding-bottom: calc(46px + env(safe-area-inset-bottom, 0px)); }
+:root[data-ait="1"] .scroll-top { bottom: calc(22px + env(safe-area-inset-bottom, 0px)); }
 
 body {
   margin: 0;

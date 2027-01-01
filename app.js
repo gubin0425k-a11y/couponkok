@@ -7,7 +7,7 @@
     card: "카드·간편결제",
     member: "멤버십·대상자 전용",
     code: "코드 입력형",
-    link: "전용 링크형",
+    link: "공식 혜택 링크",
   };
   const TYPE_ORDER = ["code", "signup", "card", "member", "link"];
 
@@ -585,37 +585,8 @@
     renderAll();
   }
 
-  /* ---------- 다크 모드 ---------- */
-  const ICON_SUN = '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
-  const ICON_MOON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a6.8 6.8 0 0 0 11 11Z"/></svg>';
-
-  function currentTheme() {
-    return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
-  }
-
-  function renderThemeButton() {
-    const btn = $("theme-toggle");
-    if (!btn) return;
-    const isDark = currentTheme() === "dark";
-    btn.innerHTML = isDark ? ICON_SUN : ICON_MOON;
-    const label = isDark ? "라이트 모드로 전환" : "다크 모드로 전환";
-    btn.setAttribute("aria-label", label);
-    btn.setAttribute("title", label);
-  }
-
-  function initTheme() {
-    if (!document.documentElement.dataset.theme) {
-      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-      document.documentElement.dataset.theme = prefersDark ? "dark" : "light";
-    }
-    renderThemeButton();
-    $("theme-toggle").addEventListener("click", () => {
-      const next = currentTheme() === "dark" ? "light" : "dark";
-      document.documentElement.dataset.theme = next;
-      try { localStorage.setItem(THEME_KEY, next); } catch (_) {}
-      renderThemeButton();
-    });
-  }
+  /* ---------- 라이트 모드 전용 (앱인토스 비게임 가이드 준수) ---------- */
+  document.documentElement.dataset.theme = "light";
 
   const zipOf = (c) => c.zip || (platformById.get(c.platform_id) || {}).zip || "deal";
 
@@ -1090,10 +1061,10 @@
       rel: "noopener noreferrer nofollow",
       "data-key": c._key,
       "data-platform-id": c.platform_id,
-      html: c.code ? `복사 후 바로가기 ${ICON_GO}` : `전용 링크 바로가기 ${ICON_GO}`,
+      html: c.code ? `코드 복사 · 공식 사이트 열기 ${ICON_GO}` : `공식 혜택 페이지 열기 ${ICON_GO}`,
       "aria-label": c.code
-        ? `${c.platform} 코드 ${c.code} 복사 후 전용 링크 열기 (새 탭)`
-        : `${c.platform} 전용 링크 열기 (새 탭)`,
+        ? `${c.platform} 코드 ${c.code} 복사 후 공식 사이트 열기`
+        : `${c.platform} 공식 혜택 페이지 열기`,
     };
     if (c.code) goProps["data-code"] = c.code;
     foot.appendChild(el("a", goProps));
@@ -1435,16 +1406,18 @@
     renderList();
   }
 
-  /* ---------- 첫 방문 고지 ---------- */
-  const hasConsent = () => {
-    try { return localStorage.getItem(CONSENT_KEY) === "1"; } catch (_) { return consentMemory; }
-  };
-  const saveConsent = () => {
-    consentMemory = true;
-    try { localStorage.setItem(CONSENT_KEY, "1"); } catch (_) { /* 저장이 막힌 브라우저 */ }
-  };
+  /* ---------- 외부 공식 링크 및 클립보드 (앱인토스 SDK 우선 · 웹 폴백) ---------- */
+  const getTossBridge = () => (window && window.ShapBlueToss ? window.ShapBlueToss : null);
 
   function openLink(href) {
+    if (!href) return;
+    const bridge = getTossBridge();
+    if (bridge && bridge.isToss) {
+      bridge.openExternalUrl(href).then((ok) => {
+        if (!ok) toast("외부 페이지를 열지 못했어요. 잠시 후 다시 시도해 주세요.");
+      });
+      return;
+    }
     let win = null;
     try { win = window.open(href, "_blank"); } catch (_) { win = null; }
     if (win) {
@@ -1460,59 +1433,20 @@
     a.remove();
   }
 
-  function closeModal() {
-    const modal = $("notice");
-    modal.hidden = true;
-    document.body.style.overflow = "";
-    pendingAction = null;
-    if (lastFocused && lastFocused.focus) lastFocused.focus();
-  }
-
-  function showNotice(trigger) {
-    const modal = $("notice");
-    lastFocused = trigger || document.activeElement;
-    modal.hidden = false;
-    document.body.style.overflow = "hidden";
-    $("notice-agree").focus();
-  }
-
   function runCouponGoAction(action, alreadyNavigated) {
     if (!action) return;
     markUsedCoupon(action.key, action.platformId, action.card);
     if (action.code) {
       copyRaw(
         action.code,
-        () => toast(`코드 ${action.code} 복사됨 · 페이지로 이동합니다`),
-        () => toast("페이지로 이동합니다")
+        () => toast(`코드 ${action.code} 복사됨 · 공식 사이트를 엽니다`),
+        () => toast("공식 사이트를 엽니다")
       );
     }
     if (!alreadyNavigated && action.href) openLink(action.href);
   }
 
-  function initNotice() {
-    $("notice-agree").addEventListener("click", () => {
-      const action = pendingAction;
-      saveConsent();
-      closeModal();
-      if (action) runCouponGoAction(action, false);
-    });
-    $("notice-decline").addEventListener("click", closeModal);
-    $("notice").addEventListener("click", (event) => {
-      if (event.target === $("notice")) closeModal();
-    });
-    document.addEventListener("keydown", (event) => {
-      if ($("notice").hidden) return;
-      if (event.key === "Escape") { closeModal(); return; }
-      if (event.key === "Tab") {
-        const focusables = [$("notice-decline"), $("notice-agree")];
-        const first = focusables[0];
-        const last = focusables[focusables.length - 1];
-        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
-        else if (!focusables.includes(document.activeElement)) { event.preventDefault(); first.focus(); }
-      }
-    });
-
+  function initCouponLinks() {
     document.addEventListener("click", (event) => {
       const link = event.target.closest ? event.target.closest("a.go") : null;
       if (!link || !link.hasAttribute("data-key")) return;
@@ -1523,10 +1457,11 @@
         platformId: link.getAttribute("data-platform-id") || "",
         card: link.closest ? link.closest("article.card") : null,
       };
-      if (!hasConsent()) {
+      const bridge = getTossBridge();
+      if (bridge && bridge.isToss) {
+        // 앱인토스 WebView에서는 웹뷰 자체 이동을 막고 Device.openURL 로 외부 브라우저/앱을 연다
         event.preventDefault();
-        pendingAction = action;
-        showNotice(link);
+        runCouponGoAction(action, false);
         return;
       }
       runCouponGoAction(action, true);
@@ -1534,11 +1469,23 @@
   }
 
   function copyRaw(text, onDone, onFail) {
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(text).then(onDone).catch(() => fallback());
-    } else fallback();
+    const bridge = getTossBridge();
+    if (bridge && bridge.isToss) {
+      bridge.copyText(text).then((ok) => {
+        if (ok) onDone();
+        else fallbackWebCopy();
+      }).catch(() => fallbackWebCopy());
+      return;
+    }
+    fallbackWebCopy();
 
-    function fallback() {
+    function fallbackWebCopy() {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onDone).catch(() => fallbackExec());
+      } else fallbackExec();
+    }
+
+    function fallbackExec() {
       const area = document.createElement("textarea");
       area.value = text;
       area.setAttribute("readonly", "");
@@ -1583,7 +1530,12 @@
   const VALID_SORTS = new Set(SORT_OPTIONS.map((s) => s.id));
 
   function routeFromHash() {
-    const raw = (location.hash || "").replace(/^#/, "");
+    let raw = (location.hash || "").replace(/^#/, "");
+    if (!raw && location.search) {
+      const searchParams = new URLSearchParams(location.search);
+      const deepRoute = searchParams.get("route");
+      if (deepRoute && deepRoute.startsWith("/")) raw = deepRoute;
+    }
     const [path, queryStr = ""] = raw.split("?");
     const params = new URLSearchParams(queryStr);
     const q = (params.get("q") || "").trim().toLowerCase();
@@ -1977,10 +1929,27 @@
     $("updated-foot").textContent = stamp;
 
     updateSavedBadge();
-    initNotice();
+    initCouponLinks();
     initScrollTop();
     initHorizontalWheel();
     applyRoute();
+
+    const bridge = getTossBridge();
+    if (bridge && bridge.isToss) {
+      bridge.bindBackHandler(() => {
+        if (state.view === "guide" && state.guidePlatform) {
+          state.guidePlatform = null;
+          syncUrl();
+          renderAll();
+          return true;
+        }
+        if (state.view !== "home" || state.zip || state.q) {
+          goHome();
+          return true;
+        }
+        return false;
+      });
+    }
 
     let timer;
     const onSearch = (event) => {
@@ -2076,6 +2045,14 @@
 
     $("share-btn").addEventListener("click", () => {
       syncUrl();
+      const b = getTossBridge();
+      const titleText = $("view-title") ? `Shap Blue · ${$("view-title").textContent}` : "Shap Blue";
+      if (b && b.isToss) {
+        b.shareRoute(buildHash(), titleText).then((ok) => {
+          if (!ok) toast("공유를 열지 못했어요. 잠시 후 다시 시도해 주세요.");
+        });
+        return;
+      }
       copyRaw(
         location.href,
         () => toast("현재 화면 링크가 복사되었어요"),
@@ -2085,8 +2062,6 @@
 
     window.addEventListener("hashchange", applyRoute);
   }
-
-  initTheme();
 
   fetch("./data/coupons.json", { cache: "no-cache" })
     .then((res) => {
